@@ -81,23 +81,23 @@ git commit -m "Live Gemini runs, scorecard and filled documents"
 git push
 ```
 
-After 1 to 2 minutes, check `ritzey25.github.io/mekar-credit-copilot` on the phone: queue, one pack, Temuan, Memo, Scorecard.
+After 1 to 2 minutes, check `ritzey25.github.io/mekar-credit-copilot` on the phone: Applications, one application, Findings, Memo, Accuracy.
 
 ### Render check (Dicky, 3 minutes)
 
 1. In the Render dashboard, open the service. The instance type must say **Free**. If it says anything else, change it to Free.
 2. Environment: `GEMINI_API_KEY` is set (the same new key), `GEMINI_MODEL` is the winner from step 4.
-3. Open `https://<service-name>.onrender.com/healthz`, expect `{"ok":true}`. Then open the app, pick Pack K twin, click "Jalankan ulang dengan AI".
+3. Open `https://<service-name>.onrender.com/healthz`, expect `{"ok":true}`. Then open the app, pick Pack K twin, click "Re-run check".
 
 The free service sleeps after 15 minutes without traffic and needs about 1 minute to wake. Open it 2 minutes before you send the link and before the presentation. Live runs on Render are lost on a restart; the stored results in the repo stay.
 
 ## 7. Demo video backup (3 minutes, QuickTime screen recording)
 
-1. Queue: two packs with "Indikasi fraud", two twins with "Data jelas".
-2. Pack I, Temuan: the Blocker (invoice already funded) with the evidence page next to the funding record.
+1. Applications: two with "Possible fraud", two twins with "Data clear".
+2. Pack I, Findings: the Blocker (invoice already funded) with the evidence page next to the funding record.
 3. The hidden-text finding: the instruction in the MOU that the AI never saw.
 4. Pack K twin, Memo: the conservative limit range and the request above the range.
-5. Scorecard: live recall and 0 false alarms on the twins.
+5. Accuracy: live recall and 0 false alarms on the twins.
 6. Sandbox on Render or localhost: plant 2 errors, see them caught.
 
 ## 8. Submit (by 13.00 WIB)
