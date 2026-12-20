@@ -1,0 +1,636 @@
+{
+ "company_profile": {
+  "entity_name": {
+   "v": "PT ARUNIKA REMPAH LESTARI",
+   "p": 1,
+   "q": "PT ARUNIKA REMPAH LESTARI"
+  },
+  "address": {
+   "v": "Jl. Kenanga Dummy No. 8, Kel. Contoh Jaya, Kota Contoh 99710",
+   "p": 1,
+   "q": "Jl. Kenanga Dummy No. 8, Kel. Contoh Jaya, Kota Contoh 99710"
+  }
+ },
+ "akta": {
+  "entity_name": {
+   "v": "PT ARUNIKA REMPAH LESTARI",
+   "p": 1,
+   "q": "PT ARUNIKA REMPAH LESTARI"
+  },
+  "akta_number": {
+   "v": "14",
+   "p": 1,
+   "q": "14"
+  },
+  "akta_date": {
+   "v": "2017-03-06",
+   "p": 1,
+   "q": "06-03-2017"
+  },
+  "persons": [
+   {
+    "name": {
+     "v": "HENDRA WIJAYA SAPUTRA",
+     "p": 1,
+     "q": "HENDRA WIJAYA SAPUTRA"
+    },
+    "role": {
+     "v": "Direktur Utama",
+     "p": 1,
+     "q": "Direktur Utama"
+    }
+   },
+   {
+    "name": {
+     "v": "MAYA PUSPITASARI",
+     "p": 1,
+     "q": "MAYA PUSPITASARI"
+    },
+    "role": {
+     "v": "Direktur",
+     "p": 1,
+     "q": "Direktur"
+    }
+   },
+   {
+    "name": {
+     "v": "RUDI HARTONO GUNAWAN",
+     "p": 1,
+     "q": "RUDI HARTONO GUNAWAN"
+    },
+    "role": {
+     "v": "Komisaris",
+     "p": 1,
+     "q": "Komisaris"
+    }
+   }
+  ],
+  "sk_number": {
+   "v": "AHU-9919922.AH.01.01.TAHUN 2017",
+   "p": 2,
+   "q": "AHU-9919922.AH.01.01.TAHUN 2017"
+  }
+ },
+ "npwp": {
+  "npwp": {
+   "v": "0912345678901000",
+   "p": 1,
+   "q": "0912345678901000"
+  },
+  "entity_name": {
+   "v": "PT ARUNIKA REMPAH LESTARI",
+   "p": 1,
+   "q": "PT ARUNIKA REMPAH LESTARI"
+  }
+ },
+ "nib": {
+  "nib": {
+   "v": "9920001234567",
+   "p": 2,
+   "q": "9920001234567"
+  },
+  "entity_name": {
+   "v": "PT ARUNIKA REMPAH LESTARI",
+   "p": 2,
+   "q": "PT ARUNIKA REMPAH LESTARI"
+  }
+ },
+ "skdu": {
+  "number": {
+   "v": "503/0871/SKDU/2026",
+   "p": 3,
+   "q": "503/0871/SKDU/2026"
+  },
+  "entity_name": {
+   "v": "PT Arunika Rempah Lestari",
+   "p": 3,
+   "q": "PT Arunika Rempah Lestari"
+  },
+  "valid_until": {
+   "v": "2027-06-30",
+   "p": 3,
+   "q": "30 Juni 2027"
+  }
+ },
+ "ktp": {
+  "persons": [
+   {
+    "nik": {
+     "v": "9971011406790001",
+     "p": 1,
+     "q": "9971011406790001"
+    },
+    "name": {
+     "v": "HENDRA WIJAYA SAPUTRA",
+     "p": 1,
+     "q": "HENDRA WIJAYA SAPUTRA"
+    },
+    "birth": {
+     "v": "1979-06-14",
+     "p": 1,
+     "q": "KOTA CONTOH, 14-06-1979"
+    },
+    "gender": {
+     "v": "LAKI-LAKI",
+     "p": 1,
+     "q": "LAKI-LAKI"
+    },
+    "address": {
+     "v": "JL. KENANGA DUMMY NO. 8",
+     "p": 1,
+     "q": "JL. KENANGA DUMMY NO. 8"
+    },
+    "role": {
+     "v": "Direktur Utama",
+     "p": 1,
+     "q": "Direktur Utama"
+    }
+   },
+   {
+    "nik": {
+     "v": "9971012210720003",
+     "p": 1,
+     "q": "9971012210720003"
+    },
+    "name": {
+     "v": "RUDI HARTONO GUNAWAN",
+     "p": 1,
+     "q": "RUDI HARTONO GUNAWAN"
+    },
+    "birth": {
+     "v": "1972-10-22",
+     "p": 1,
+     "q": "KOTA CONTOH, 22-10-1972"
+    },
+    "gender": {
+     "v": "LAKI-LAKI",
+     "p": 1,
+     "q": "LAKI-LAKI"
+    },
+    "address": {
+     "v": "JL. KENANGA DUMMY NO. 8",
+     "p": 1,
+     "q": "JL. KENANGA DUMMY NO. 8"
+    },
+    "role": {
+     "v": "Komisaris",
+     "p": 1,
+     "q": "Komisaris"
+    }
+   }
+  ]
+ },
+ "invoice": {
+  "seller_name": {
+   "v": "PT ARUNIKA REMPAH LESTARI",
+   "p": 1,
+   "q": "PT ARUNIKA REMPAH LESTARI"
+  },
+  "invoice_number": {
+   "v": "INV/ARL/2026/11/0457",
+   "p": 1,
+   "q": "INV/ARL/2026/11/0457"
+  },
+  "invoice_date": {
+   "v": "2026-11-14",
+   "p": 1,
+   "q": "14 November 2026"
+  },
+  "due_date": {
+   "v": "2027-04-13",
+   "p": 1,
+   "q": "13 April 2027"
+  },
+  "buyer_name": {
+   "v": "PT Cahaya Pangan Sejahtera",
+   "p": 1,
+   "q": "PT Cahaya Pangan Sejahtera"
+  },
+  "total_amount": {
+   "v": 1150000000,
+   "p": 1,
+   "q": "Rp 1.150.000.000"
+  }
+ },
+ "mou": {
+  "mou_number": {
+   "v": "017/MOU/CPS-ARL/III/2026",
+   "p": 1,
+   "q": "017/MOU/CPS-ARL/III/2026"
+  },
+  "mou_date": {
+   "v": "2026-03-02",
+   "p": 1,
+   "q": "02-03-2026"
+  },
+  "party_seller": {
+   "v": "PT Arunika Rempah Lestari",
+   "p": 1,
+   "q": "PT Arunika Rempah Lestari"
+  },
+  "party_buyer": {
+   "v": "PT Cahaya Pangan Sentosa",
+   "p": 1,
+   "q": "PT Cahaya Pangan Sentosa"
+  },
+  "valid_until": {
+   "v": "2026-09-30",
+   "p": 1,
+   "q": "30-09-2026"
+  },
+  "max_invoice_amount": {
+   "v": 1000000000,
+   "p": 1,
+   "q": "Rp 1.000.000.000"
+  },
+  "payment_term_days": {
+   "v": 60,
+   "p": 1,
+   "q": "60 hari kalender"
+  }
+ },
+ "bank_statement": {
+  "holder": {
+   "v": "PT ARUNIKA REMPAH LESTARI",
+   "p": 1,
+   "q": "PT ARUNIKA REMPAH LESTARI"
+  },
+  "account": {
+   "v": "9900-1234-5678",
+   "p": 1,
+   "q": "9900-1234-5678"
+  },
+  "opening_balance": {
+   "v": 640000000,
+   "p": 1,
+   "q": "640.000.000"
+  },
+  "closing_balance": {
+   "v": 1932000000,
+   "p": 1,
+   "q": "1.932.000.000"
+  },
+  "rows": [
+   {
+    "date": "2026-05-03",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 260000000,
+    "balance": 900000000
+   },
+   {
+    "date": "2026-05-09",
+    "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+    "debit": 0,
+    "credit": 69000000,
+    "balance": 969000000
+   },
+   {
+    "date": "2026-05-12",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 175000000,
+    "credit": 0,
+    "balance": 794000000
+   },
+   {
+    "date": "2026-05-17",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 281000000,
+    "balance": 1075000000
+   },
+   {
+    "date": "2026-05-21",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 153000000,
+    "credit": 0,
+    "balance": 922000000
+   },
+   {
+    "date": "2026-05-25",
+    "desc": "PEMBAYARAN GAJI KARYAWAN",
+    "debit": 48000000,
+    "credit": 0,
+    "balance": 874000000
+   },
+   {
+    "date": "2026-05-28",
+    "desc": "SETOR PAJAK",
+    "debit": 9500000,
+    "credit": 0,
+    "balance": 864500000
+   },
+   {
+    "date": "2026-06-03",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 244000000,
+    "balance": 1108500000
+   },
+   {
+    "date": "2026-06-09",
+    "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+    "debit": 0,
+    "credit": 94000000,
+    "balance": 1202500000
+   },
+   {
+    "date": "2026-06-12",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 156000000,
+    "credit": 0,
+    "balance": 1046500000
+   },
+   {
+    "date": "2026-06-17",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 263000000,
+    "balance": 1309500000
+   },
+   {
+    "date": "2026-06-21",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 187000000,
+    "credit": 0,
+    "balance": 1122500000
+   },
+   {
+    "date": "2026-06-25",
+    "desc": "PEMBAYARAN GAJI KARYAWAN",
+    "debit": 48000000,
+    "credit": 0,
+    "balance": 1074500000
+   },
+   {
+    "date": "2026-06-28",
+    "desc": "SETOR PAJAK",
+    "debit": 9500000,
+    "credit": 0,
+    "balance": 1065000000
+   },
+   {
+    "date": "2026-07-03",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 243000000,
+    "balance": 1308000000
+   },
+   {
+    "date": "2026-07-09",
+    "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+    "debit": 0,
+    "credit": 92000000,
+    "balance": 1400000000
+   },
+   {
+    "date": "2026-07-12",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 163000000,
+    "credit": 0,
+    "balance": 1237000000
+   },
+   {
+    "date": "2026-07-17",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 242000000,
+    "balance": 1479000000
+   },
+   {
+    "date": "2026-07-21",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 155000000,
+    "credit": 0,
+    "balance": 1324000000
+   },
+   {
+    "date": "2026-07-25",
+    "desc": "PEMBAYARAN GAJI KARYAWAN",
+    "debit": 48000000,
+    "credit": 0,
+    "balance": 1276000000
+   },
+   {
+    "date": "2026-07-28",
+    "desc": "SETOR PAJAK",
+    "debit": 9500000,
+    "credit": 0,
+    "balance": 1266500000
+   },
+   {
+    "date": "2026-08-03",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 267000000,
+    "balance": 1533500000
+   },
+   {
+    "date": "2026-08-09",
+    "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+    "debit": 0,
+    "credit": 86000000,
+    "balance": 1619500000
+   },
+   {
+    "date": "2026-08-12",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 154000000,
+    "credit": 0,
+    "balance": 1465500000
+   },
+   {
+    "date": "2026-08-17",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 255000000,
+    "balance": 1720500000
+   },
+   {
+    "date": "2026-08-21",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 155000000,
+    "credit": 0,
+    "balance": 1565500000
+   },
+   {
+    "date": "2026-08-25",
+    "desc": "PEMBAYARAN GAJI KARYAWAN",
+    "debit": 48000000,
+    "credit": 0,
+    "balance": 1517500000
+   },
+   {
+    "date": "2026-08-28",
+    "desc": "SETOR PAJAK",
+    "debit": 9500000,
+    "credit": 0,
+    "balance": 1508000000
+   },
+   {
+    "date": "2026-09-03",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 275000000,
+    "balance": 1783000000
+   },
+   {
+    "date": "2026-09-09",
+    "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+    "debit": 0,
+    "credit": 87000000,
+    "balance": 1870000000
+   },
+   {
+    "date": "2026-09-12",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 153000000,
+    "credit": 0,
+    "balance": 1717000000
+   },
+   {
+    "date": "2026-09-17",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 442000000,
+    "balance": 2009000000
+   },
+   {
+    "date": "2026-09-21",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 186000000,
+    "credit": 0,
+    "balance": 1823000000
+   },
+   {
+    "date": "2026-09-25",
+    "desc": "PEMBAYARAN GAJI KARYAWAN",
+    "debit": 48000000,
+    "credit": 0,
+    "balance": 1775000000
+   },
+   {
+    "date": "2026-09-28",
+    "desc": "SETOR PAJAK",
+    "debit": 9500000,
+    "credit": 0,
+    "balance": 1765500000
+   },
+   {
+    "date": "2026-10-03",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 247000000,
+    "balance": 2012500000
+   },
+   {
+    "date": "2026-10-09",
+    "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+    "debit": 0,
+    "credit": 74000000,
+    "balance": 2086500000
+   },
+   {
+    "date": "2026-10-12",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 190000000,
+    "credit": 0,
+    "balance": 1896500000
+   },
+   {
+    "date": "2026-10-17",
+    "desc": "TRF MASUK CV ANEKA SNACK NUSANTARA",
+    "debit": 0,
+    "credit": 280000000,
+    "balance": 2176500000
+   },
+   {
+    "date": "2026-10-21",
+    "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+    "debit": 187000000,
+    "credit": 0,
+    "balance": 1989500000
+   },
+   {
+    "date": "2026-10-25",
+    "desc": "PEMBAYARAN GAJI KARYAWAN",
+    "debit": 48000000,
+    "credit": 0,
+    "balance": 1941500000
+   },
+   {
+    "date": "2026-10-28",
+    "desc": "SETOR PAJAK",
+    "debit": 9500000,
+    "credit": 0,
+    "balance": 1932000000
+   }
+  ]
+ },
+ "financials_3m": {
+  "revenue_by_month": {
+   "2026-08": {
+    "v": 1824000000,
+    "p": 1,
+    "q": "1.824.000.000"
+   },
+   "2026-09": {
+    "v": 1962000000,
+    "p": 1,
+    "q": "1.962.000.000"
+   },
+   "2026-10": {
+    "v": 1803000000,
+    "p": 1,
+    "q": "1.803.000.000"
+   }
+  },
+  "total_assets": {
+   "v": 4250000000,
+   "p": 1,
+   "q": "4.250.000.000"
+  },
+  "total_liabilities": {
+   "v": 1730000000,
+   "p": 1,
+   "q": "1.730.000.000"
+  },
+  "total_equity": {
+   "v": 2520000000,
+   "p": 1,
+   "q": "2.520.000.000"
+  }
+ },
+ "financials_2y": {
+  "revenue_2024": {
+   "v": 5480000000,
+   "p": 1,
+   "q": "5.480.000.000"
+  },
+  "revenue_2025": {
+   "v": 6390000000,
+   "p": 1,
+   "q": "6.390.000.000"
+  },
+  "net_income_2025": {
+   "v": 512000000,
+   "p": 1,
+   "q": "512.000.000"
+  },
+  "total_assets_2025": {
+   "v": 3980000000,
+   "p": 1,
+   "q": "3.980.000.000"
+  },
+  "total_liabilities_2025": {
+   "v": 1610000000,
+   "p": 1,
+   "q": "1.610.000.000"
+  },
+  "total_equity_2025": {
+   "v": 2370000000,
+   "p": 1,
+   "q": "2.370.000.000"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+data/packs/custom-*/
+data/packs/*/_page_*
+runs/custom-*/
+runs/*/review.json

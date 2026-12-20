@@ -1,0 +1,1221 @@
+{
+ "pack_id": "pack-i-twin",
+ "label": "Pack I twin - Invoice, tanpa kesalahan ditanam",
+ "product": "invoice",
+ "application": {
+  "applicant": "PT Arunika Rempah Lestari",
+  "product": "Pendanaan Invoice",
+  "requested_amount": 680000000,
+  "tenor_months": 3,
+  "planned_disbursement": "2026-12-23",
+  "invoice_number": "INV/ARL/2026/12/0512",
+  "purpose": "Modal kerja atas invoice berjalan"
+ },
+ "run_at": "2026-12-20T15:48:26+00:00",
+ "mode": "offline",
+ "versions": {
+  "ruleset": "2026-12-20.1",
+  "extractor": "offline (truth file, no model)",
+  "model": null
+ },
+ "file_sha256": {
+  "01_company_profile.pdf": "011903e7dd788047b1f7701198cc428bc97225425baa733db703fc88c2a46dd5",
+  "02_akta_sk_menkumham.pdf": "65fb4e9f5d6d2c7786d0ab79e45f9ed4b5f7b7a39adf7a401893bd3caed3be3f",
+  "03_npwp_nib_skdu.pdf": "6067242216ee951a94eb5707a14e48cb9d6eae97314a0a0124008ad87f3b60cf",
+  "04_ktp_npwp_pengurus.pdf": "af1d015f8cee76e320323ffa1159af325cc0037b65866841b56ba0c1f2d100ad",
+  "05_invoice.pdf": "5ca5ebc0e041cb1e9b6270b884cf240ed2a9f9d3ed7029864f579a8f52808987",
+  "06_mou_pembeli.pdf": "7a30746a5e775c3fbddf5ad8cda36e3d3de728c91747c3dd77e948e848fffccf",
+  "07_rekening_koran.pdf": "31dac25f4daa6e92bfe2e39f22ac29493054b7f2d9987ead09d5e2e16c47bc3b",
+  "08_laporan_keuangan_3_bulan.pdf": "5e1ddd16e3db2082236ede6c1a8381e0147c55259a243182a20ef5391e1f49d5",
+  "09_laporan_keuangan_2_tahun.pdf": "63047693bbc62efe76a793a3afd8e15d03eabf1eb7fbc0619d2709a116a6e0e8"
+ },
+ "cost": {
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 8.9
+ },
+ "extraction": {
+  "slots": {
+   "company_profile": {
+    "file": "01_company_profile.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "entity_name": {
+      "v": "PT ARUNIKA REMPAH LESTARI",
+      "p": 1,
+      "q": "PT ARUNIKA REMPAH LESTARI",
+      "c": 0.9,
+      "ok": true
+     },
+     "address": {
+      "v": "Jl. Kenanga Dummy No. 8, Kel. Contoh Jaya, Kota Contoh 99710",
+      "p": 1,
+      "q": "Jl. Kenanga Dummy No. 8, Kel. Contoh Jaya, Kota Contoh 99710",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "akta": {
+    "file": "02_akta_sk_menkumham.pdf",
+    "scan": true,
+    "pages": 2,
+    "fields": {
+     "entity_name": {
+      "v": "PT ARUNIKA REMPAH LESTARI",
+      "p": 1,
+      "q": "PT ARUNIKA REMPAH LESTARI",
+      "c": 0.9,
+      "ok": true
+     },
+     "akta_number": {
+      "v": "14",
+      "p": 1,
+      "q": "14",
+      "c": 0.9,
+      "ok": true
+     },
+     "akta_date": {
+      "v": "2017-03-06",
+      "p": 1,
+      "q": "06-03-2017",
+      "c": 0.9,
+      "ok": true
+     },
+     "persons": [
+      {
+       "name": {
+        "v": "HENDRA WIJAYA SAPUTRA",
+        "p": 1,
+        "q": "HENDRA WIJAYA SAPUTRA",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Direktur Utama",
+        "p": 1,
+        "q": "Direktur Utama",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "MAYA PUSPITASARI",
+        "p": 1,
+        "q": "MAYA PUSPITASARI",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Direktur",
+        "p": 1,
+        "q": "Direktur",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "RUDI HARTONO GUNAWAN",
+        "p": 1,
+        "q": "RUDI HARTONO GUNAWAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Komisaris",
+        "p": 1,
+        "q": "Komisaris",
+        "c": 0.9,
+        "ok": true
+       }
+      }
+     ],
+     "sk_number": {
+      "v": "AHU-9919922.AH.01.01.TAHUN 2017",
+      "p": 2,
+      "q": "AHU-9919922.AH.01.01.TAHUN 2017",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "npwp": {
+    "file": "03_npwp_nib_skdu.pdf",
+    "scan": false,
+    "pages": 3,
+    "fields": {
+     "npwp": {
+      "v": "0912345678901000",
+      "p": 1,
+      "q": "0912345678901000",
+      "c": 0.9,
+      "ok": true
+     },
+     "entity_name": {
+      "v": "PT ARUNIKA REMPAH LESTARI",
+      "p": 1,
+      "q": "PT ARUNIKA REMPAH LESTARI",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "nib": {
+    "file": "03_npwp_nib_skdu.pdf",
+    "scan": false,
+    "pages": 3,
+    "fields": {
+     "nib": {
+      "v": "9920001234567",
+      "p": 2,
+      "q": "9920001234567",
+      "c": 0.9,
+      "ok": true
+     },
+     "entity_name": {
+      "v": "PT ARUNIKA REMPAH LESTARI",
+      "p": 2,
+      "q": "PT ARUNIKA REMPAH LESTARI",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "skdu": {
+    "file": "03_npwp_nib_skdu.pdf",
+    "scan": false,
+    "pages": 3,
+    "fields": {
+     "number": {
+      "v": "503/0871/SKDU/2026",
+      "p": 3,
+      "q": "503/0871/SKDU/2026",
+      "c": 0.9,
+      "ok": true
+     },
+     "entity_name": {
+      "v": "PT Arunika Rempah Lestari",
+      "p": 3,
+      "q": "PT Arunika Rempah Lestari",
+      "c": 0.9,
+      "ok": true
+     },
+     "valid_until": {
+      "v": "2027-06-30",
+      "p": 3,
+      "q": "30 Juni 2027",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "ktp": {
+    "file": "04_ktp_npwp_pengurus.pdf",
+    "scan": false,
+    "pages": 2,
+    "fields": {
+     "persons": [
+      {
+       "nik": {
+        "v": "9971011406790001",
+        "p": 1,
+        "q": "9971011406790001",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "HENDRA WIJAYA SAPUTRA",
+        "p": 1,
+        "q": "HENDRA WIJAYA SAPUTRA",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1979-06-14",
+        "p": 1,
+        "q": "KOTA CONTOH, 14-06-1979",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "LAKI-LAKI",
+        "p": 1,
+        "q": "LAKI-LAKI",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 1,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Direktur Utama",
+        "p": 1,
+        "q": "Direktur Utama",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "nik": {
+        "v": "9971014302860002",
+        "p": 1,
+        "q": "9971014302860002",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "MAYA PUSPITASARI",
+        "p": 1,
+        "q": "MAYA PUSPITASARI",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1986-02-03",
+        "p": 1,
+        "q": "KOTA CONTOH, 03-02-1986",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "PEREMPUAN",
+        "p": 1,
+        "q": "PEREMPUAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 1,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Direktur",
+        "p": 1,
+        "q": "Direktur",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "nik": {
+        "v": "9971012210720003",
+        "p": 2,
+        "q": "9971012210720003",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "RUDI HARTONO GUNAWAN",
+        "p": 2,
+        "q": "RUDI HARTONO GUNAWAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1972-10-22",
+        "p": 2,
+        "q": "KOTA CONTOH, 22-10-1972",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "LAKI-LAKI",
+        "p": 2,
+        "q": "LAKI-LAKI",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 2,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Komisaris",
+        "p": 2,
+        "q": "Komisaris",
+        "c": 0.9,
+        "ok": true
+       }
+      }
+     ]
+    }
+   },
+   "invoice": {
+    "file": "05_invoice.pdf",
+    "scan": true,
+    "pages": 1,
+    "fields": {
+     "seller_name": {
+      "v": "PT ARUNIKA REMPAH LESTARI",
+      "p": 1,
+      "q": "PT ARUNIKA REMPAH LESTARI",
+      "c": 0.9,
+      "ok": true
+     },
+     "invoice_number": {
+      "v": "INV/ARL/2026/12/0512",
+      "p": 1,
+      "q": "INV/ARL/2026/12/0512",
+      "c": 0.9,
+      "ok": true
+     },
+     "invoice_date": {
+      "v": "2026-12-09",
+      "p": 1,
+      "q": "9 Desember 2026",
+      "c": 0.9,
+      "ok": true
+     },
+     "due_date": {
+      "v": "2027-02-07",
+      "p": 1,
+      "q": "7 Februari 2027",
+      "c": 0.9,
+      "ok": true
+     },
+     "buyer_name": {
+      "v": "PT Cahaya Pangan Sentosa",
+      "p": 1,
+      "q": "PT Cahaya Pangan Sentosa",
+      "c": 0.9,
+      "ok": true
+     },
+     "total_amount": {
+      "v": 850000000,
+      "p": 1,
+      "q": "Rp 850.000.000",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "mou": {
+    "file": "06_mou_pembeli.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "mou_number": {
+      "v": "017/MOU/CPS-ARL/III/2026",
+      "p": 1,
+      "q": "017/MOU/CPS-ARL/III/2026",
+      "c": 0.9,
+      "ok": true
+     },
+     "mou_date": {
+      "v": "2026-03-02",
+      "p": 1,
+      "q": "02-03-2026",
+      "c": 0.9,
+      "ok": true
+     },
+     "party_seller": {
+      "v": "PT Arunika Rempah Lestari",
+      "p": 1,
+      "q": "PT Arunika Rempah Lestari",
+      "c": 0.9,
+      "ok": true
+     },
+     "party_buyer": {
+      "v": "PT Cahaya Pangan Sentosa",
+      "p": 1,
+      "q": "PT Cahaya Pangan Sentosa",
+      "c": 0.9,
+      "ok": true
+     },
+     "valid_until": {
+      "v": "2026-12-31",
+      "p": 1,
+      "q": "31-12-2026",
+      "c": 0.9,
+      "ok": true
+     },
+     "max_invoice_amount": {
+      "v": 1000000000,
+      "p": 1,
+      "q": "Rp 1.000.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "payment_term_days": {
+      "v": 60,
+      "p": 1,
+      "q": "60 hari kalender",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "bank_statement": {
+    "file": "07_rekening_koran.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "holder": {
+      "v": "PT ARUNIKA REMPAH LESTARI",
+      "p": 1,
+      "q": "PT ARUNIKA REMPAH LESTARI",
+      "c": 0.9,
+      "ok": true
+     },
+     "account": {
+      "v": "9900-1234-5678",
+      "p": 1,
+      "q": "9900-1234-5678",
+      "c": 0.9,
+      "ok": true
+     },
+     "opening_balance": {
+      "v": 640000000,
+      "p": 1,
+      "q": "640.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "closing_balance": {
+      "v": 1932000000,
+      "p": 1,
+      "q": "1.932.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "rows": [
+      {
+       "date": "2026-05-03",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 260000000,
+       "balance": 900000000,
+       "p": 1,
+       "q": "03/05/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 260.000.000 900.000.000"
+      },
+      {
+       "date": "2026-05-09",
+       "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+       "debit": 0,
+       "credit": 69000000,
+       "balance": 969000000,
+       "p": 1,
+       "q": "09/05/2026 TRF MASUK TOKO BUMBU SEJAHTERA 0 69.000.000 969.000.000"
+      },
+      {
+       "date": "2026-05-12",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 175000000,
+       "credit": 0,
+       "balance": 794000000,
+       "p": 1,
+       "q": "12/05/2026 TRF KELUAR SUPPLIER REMPAH TANI 175.000.000 0 794.000.000"
+      },
+      {
+       "date": "2026-05-17",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 281000000,
+       "balance": 1075000000,
+       "p": 1,
+       "q": "17/05/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 281.000.000 1.075.000.000"
+      },
+      {
+       "date": "2026-05-21",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 153000000,
+       "credit": 0,
+       "balance": 922000000,
+       "p": 1,
+       "q": "21/05/2026 TRF KELUAR SUPPLIER REMPAH TANI 153.000.000 0 922.000.000"
+      },
+      {
+       "date": "2026-05-25",
+       "desc": "PEMBAYARAN GAJI KARYAWAN",
+       "debit": 48000000,
+       "credit": 0,
+       "balance": 874000000,
+       "p": 1,
+       "q": "25/05/2026 PEMBAYARAN GAJI KARYAWAN 48.000.000 0 874.000.000"
+      },
+      {
+       "date": "2026-05-28",
+       "desc": "SETOR PAJAK",
+       "debit": 9500000,
+       "credit": 0,
+       "balance": 864500000,
+       "p": 1,
+       "q": "28/05/2026 SETOR PAJAK 9.500.000 0 864.500.000"
+      },
+      {
+       "date": "2026-06-03",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 244000000,
+       "balance": 1108500000,
+       "p": 1,
+       "q": "03/06/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 244.000.000 1.108.500.000"
+      },
+      {
+       "date": "2026-06-09",
+       "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+       "debit": 0,
+       "credit": 94000000,
+       "balance": 1202500000,
+       "p": 1,
+       "q": "09/06/2026 TRF MASUK TOKO BUMBU SEJAHTERA 0 94.000.000 1.202.500.000"
+      },
+      {
+       "date": "2026-06-12",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 156000000,
+       "credit": 0,
+       "balance": 1046500000,
+       "p": 1,
+       "q": "12/06/2026 TRF KELUAR SUPPLIER REMPAH TANI 156.000.000 0 1.046.500.000"
+      },
+      {
+       "date": "2026-06-17",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 263000000,
+       "balance": 1309500000,
+       "p": 1,
+       "q": "17/06/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 263.000.000 1.309.500.000"
+      },
+      {
+       "date": "2026-06-21",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 187000000,
+       "credit": 0,
+       "balance": 1122500000,
+       "p": 1,
+       "q": "21/06/2026 TRF KELUAR SUPPLIER REMPAH TANI 187.000.000 0 1.122.500.000"
+      },
+      {
+       "date": "2026-06-25",
+       "desc": "PEMBAYARAN GAJI KARYAWAN",
+       "debit": 48000000,
+       "credit": 0,
+       "balance": 1074500000,
+       "p": 1,
+       "q": "25/06/2026 PEMBAYARAN GAJI KARYAWAN 48.000.000 0 1.074.500.000"
+      },
+      {
+       "date": "2026-06-28",
+       "desc": "SETOR PAJAK",
+       "debit": 9500000,
+       "credit": 0,
+       "balance": 1065000000,
+       "p": 1,
+       "q": "28/06/2026 SETOR PAJAK 9.500.000 0 1.065.000.000"
+      },
+      {
+       "date": "2026-07-03",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 243000000,
+       "balance": 1308000000,
+       "p": 1,
+       "q": "03/07/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 243.000.000 1.308.000.000"
+      },
+      {
+       "date": "2026-07-09",
+       "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+       "debit": 0,
+       "credit": 92000000,
+       "balance": 1400000000,
+       "p": 1,
+       "q": "09/07/2026 TRF MASUK TOKO BUMBU SEJAHTERA 0 92.000.000 1.400.000.000"
+      },
+      {
+       "date": "2026-07-12",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 163000000,
+       "credit": 0,
+       "balance": 1237000000,
+       "p": 1,
+       "q": "12/07/2026 TRF KELUAR SUPPLIER REMPAH TANI 163.000.000 0 1.237.000.000"
+      },
+      {
+       "date": "2026-07-17",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 242000000,
+       "balance": 1479000000,
+       "p": 1,
+       "q": "17/07/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 242.000.000 1.479.000.000"
+      },
+      {
+       "date": "2026-07-21",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 155000000,
+       "credit": 0,
+       "balance": 1324000000,
+       "p": 1,
+       "q": "21/07/2026 TRF KELUAR SUPPLIER REMPAH TANI 155.000.000 0 1.324.000.000"
+      },
+      {
+       "date": "2026-07-25",
+       "desc": "PEMBAYARAN GAJI KARYAWAN",
+       "debit": 48000000,
+       "credit": 0,
+       "balance": 1276000000,
+       "p": 1,
+       "q": "25/07/2026 PEMBAYARAN GAJI KARYAWAN 48.000.000 0 1.276.000.000"
+      },
+      {
+       "date": "2026-07-28",
+       "desc": "SETOR PAJAK",
+       "debit": 9500000,
+       "credit": 0,
+       "balance": 1266500000,
+       "p": 1,
+       "q": "28/07/2026 SETOR PAJAK 9.500.000 0 1.266.500.000"
+      },
+      {
+       "date": "2026-08-03",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 267000000,
+       "balance": 1533500000,
+       "p": 1,
+       "q": "03/08/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 267.000.000 1.533.500.000"
+      },
+      {
+       "date": "2026-08-09",
+       "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+       "debit": 0,
+       "credit": 86000000,
+       "balance": 1619500000,
+       "p": 1,
+       "q": "09/08/2026 TRF MASUK TOKO BUMBU SEJAHTERA 0 86.000.000 1.619.500.000"
+      },
+      {
+       "date": "2026-08-12",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 154000000,
+       "credit": 0,
+       "balance": 1465500000,
+       "p": 1,
+       "q": "12/08/2026 TRF KELUAR SUPPLIER REMPAH TANI 154.000.000 0 1.465.500.000"
+      },
+      {
+       "date": "2026-08-17",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 255000000,
+       "balance": 1720500000,
+       "p": 1,
+       "q": "17/08/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 255.000.000 1.720.500.000"
+      },
+      {
+       "date": "2026-08-21",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 155000000,
+       "credit": 0,
+       "balance": 1565500000,
+       "p": 1,
+       "q": "21/08/2026 TRF KELUAR SUPPLIER REMPAH TANI 155.000.000 0 1.565.500.000"
+      },
+      {
+       "date": "2026-08-25",
+       "desc": "PEMBAYARAN GAJI KARYAWAN",
+       "debit": 48000000,
+       "credit": 0,
+       "balance": 1517500000,
+       "p": 1,
+       "q": "25/08/2026 PEMBAYARAN GAJI KARYAWAN 48.000.000 0 1.517.500.000"
+      },
+      {
+       "date": "2026-08-28",
+       "desc": "SETOR PAJAK",
+       "debit": 9500000,
+       "credit": 0,
+       "balance": 1508000000,
+       "p": 1,
+       "q": "28/08/2026 SETOR PAJAK 9.500.000 0 1.508.000.000"
+      },
+      {
+       "date": "2026-09-03",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 275000000,
+       "balance": 1783000000,
+       "p": 1,
+       "q": "03/09/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 275.000.000 1.783.000.000"
+      },
+      {
+       "date": "2026-09-09",
+       "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+       "debit": 0,
+       "credit": 87000000,
+       "balance": 1870000000,
+       "p": 1,
+       "q": "09/09/2026 TRF MASUK TOKO BUMBU SEJAHTERA 0 87.000.000 1.870.000.000"
+      },
+      {
+       "date": "2026-09-12",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 153000000,
+       "credit": 0,
+       "balance": 1717000000,
+       "p": 1,
+       "q": "12/09/2026 TRF KELUAR SUPPLIER REMPAH TANI 153.000.000 0 1.717.000.000"
+      },
+      {
+       "date": "2026-09-17",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 292000000,
+       "balance": 2009000000,
+       "p": 1,
+       "q": "17/09/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 292.000.000 2.009.000.000"
+      },
+      {
+       "date": "2026-09-21",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 186000000,
+       "credit": 0,
+       "balance": 1823000000,
+       "p": 1,
+       "q": "21/09/2026 TRF KELUAR SUPPLIER REMPAH TANI 186.000.000 0 1.823.000.000"
+      },
+      {
+       "date": "2026-09-25",
+       "desc": "PEMBAYARAN GAJI KARYAWAN",
+       "debit": 48000000,
+       "credit": 0,
+       "balance": 1775000000,
+       "p": 1,
+       "q": "25/09/2026 PEMBAYARAN GAJI KARYAWAN 48.000.000 0 1.775.000.000"
+      },
+      {
+       "date": "2026-09-28",
+       "desc": "SETOR PAJAK",
+       "debit": 9500000,
+       "credit": 0,
+       "balance": 1765500000,
+       "p": 1,
+       "q": "28/09/2026 SETOR PAJAK 9.500.000 0 1.765.500.000"
+      },
+      {
+       "date": "2026-10-03",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 247000000,
+       "balance": 2012500000,
+       "p": 1,
+       "q": "03/10/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 247.000.000 2.012.500.000"
+      },
+      {
+       "date": "2026-10-09",
+       "desc": "TRF MASUK TOKO BUMBU SEJAHTERA",
+       "debit": 0,
+       "credit": 74000000,
+       "balance": 2086500000,
+       "p": 1,
+       "q": "09/10/2026 TRF MASUK TOKO BUMBU SEJAHTERA 0 74.000.000 2.086.500.000"
+      },
+      {
+       "date": "2026-10-12",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 190000000,
+       "credit": 0,
+       "balance": 1896500000,
+       "p": 1,
+       "q": "12/10/2026 TRF KELUAR SUPPLIER REMPAH TANI 190.000.000 0 1.896.500.000"
+      },
+      {
+       "date": "2026-10-17",
+       "desc": "TRF MASUK PT CAHAYA PANGAN SENTOSA",
+       "debit": 0,
+       "credit": 280000000,
+       "balance": 2176500000,
+       "p": 1,
+       "q": "17/10/2026 TRF MASUK PT CAHAYA PANGAN SENTOSA 0 280.000.000 2.176.500.000"
+      },
+      {
+       "date": "2026-10-21",
+       "desc": "TRF KELUAR SUPPLIER REMPAH TANI",
+       "debit": 187000000,
+       "credit": 0,
+       "balance": 1989500000,
+       "p": 1,
+       "q": "21/10/2026 TRF KELUAR SUPPLIER REMPAH TANI 187.000.000 0 1.989.500.000"
+      },
+      {
+       "date": "2026-10-25",
+       "desc": "PEMBAYARAN GAJI KARYAWAN",
+       "debit": 48000000,
+       "credit": 0,
+       "balance": 1941500000,
+       "p": 1,
+       "q": "25/10/2026 PEMBAYARAN GAJI KARYAWAN 48.000.000 0 1.941.500.000"
+      },
+      {
+       "date": "2026-10-28",
+       "desc": "SETOR PAJAK",
+       "debit": 9500000,
+       "credit": 0,
+       "balance": 1932000000,
+       "p": 1,
+       "q": "28/10/2026 SETOR PAJAK 9.500.000 0 1.932.000.000"
+      }
+     ]
+    }
+   },
+   "financials_3m": {
+    "file": "08_laporan_keuangan_3_bulan.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "revenue_by_month": {
+      "2026-08": {
+       "v": 632000000,
+       "p": 1,
+       "q": "632.000.000",
+       "c": 0.9,
+       "ok": true
+      },
+      "2026-09": {
+       "v": 680000000,
+       "p": 1,
+       "q": "680.000.000",
+       "c": 0.9,
+       "ok": true
+      },
+      "2026-10": {
+       "v": 625000000,
+       "p": 1,
+       "q": "625.000.000",
+       "c": 0.9,
+       "ok": true
+      }
+     },
+     "total_assets": {
+      "v": 4250000000,
+      "p": 1,
+      "q": "4.250.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "total_liabilities": {
+      "v": 1730000000,
+      "p": 1,
+      "q": "1.730.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "total_equity": {
+      "v": 2520000000,
+      "p": 1,
+      "q": "2.520.000.000",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "financials_2y": {
+    "file": "09_laporan_keuangan_2_tahun.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "revenue_2024": {
+      "v": 5480000000,
+      "p": 1,
+      "q": "5.480.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "revenue_2025": {
+      "v": 6390000000,
+      "p": 1,
+      "q": "6.390.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "net_income_2025": {
+      "v": 512000000,
+      "p": 1,
+      "q": "512.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "total_assets_2025": {
+      "v": 3980000000,
+      "p": 1,
+      "q": "3.980.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "total_liabilities_2025": {
+      "v": 1610000000,
+      "p": 1,
+      "q": "1.610.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "total_equity_2025": {
+      "v": 2370000000,
+      "p": 1,
+      "q": "2.370.000.000",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   }
+  },
+  "hidden_text": {},
+  "meta": {
+   "extractor": "offline (truth file, no model)",
+   "model": null,
+   "calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 8.9
+  }
+ },
+ "flags": [],
+ "passed": [
+  {
+   "check": "DOC_PRESENT",
+   "what": "Company profile perusahaan"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Akta pendirian dan perubahan beserta SK Menkumham"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "NPWP perusahaan"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "NIB perusahaan"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "SKDU perusahaan"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "KTP dan NPWP Direksi dan Komisaris"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Invoice"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "MOU dengan buyer (jika ada)"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Laporan keuangan 3 bulan terakhir"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Laporan keuangan 2 tahun terakhir"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Rekening koran 6 bulan terakhir"
+  },
+  {
+   "check": "HIDDEN_TEXT",
+   "what": "Tidak ada teks tersembunyi"
+  },
+  {
+   "check": "NIB_FORMAT",
+   "what": "NIB 13 digit"
+  },
+  {
+   "check": "NPWP_FORMAT",
+   "what": "NPWP 16 digit"
+  },
+  {
+   "check": "SKDU_VALID",
+   "what": "SKDU masih berlaku"
+  },
+  {
+   "check": "ENTITY_NAME_MATCH",
+   "what": "Nama badan usaha sama di semua dokumen"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "HENDRA WIJAYA SAPUTRA"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "MAYA PUSPITASARI"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "RUDI HARTONO GUNAWAN"
+  },
+  {
+   "check": "PERSON_HAS_KTP",
+   "what": "HENDRA WIJAYA SAPUTRA"
+  },
+  {
+   "check": "PERSON_HAS_KTP",
+   "what": "MAYA PUSPITASARI"
+  },
+  {
+   "check": "PERSON_HAS_KTP",
+   "what": "RUDI HARTONO GUNAWAN"
+  },
+  {
+   "check": "BOARD_MATCHES_AKTA",
+   "what": "Susunan pengurus sama dengan akta"
+  },
+  {
+   "check": "HISTORY_LINK",
+   "what": "Tidak ada keterkaitan dengan pengajuan bermasalah"
+  },
+  {
+   "check": "INV_BUYER_MATCHES_MOU",
+   "what": "Pembeli sama dengan MOU"
+  },
+  {
+   "check": "INV_DATE_WITHIN_MOU",
+   "what": "Invoice dalam masa berlaku MOU"
+  },
+  {
+   "check": "INV_AMOUNT_WITHIN_MOU_CAP",
+   "what": "Nilai invoice dalam batas MOU"
+  },
+  {
+   "check": "INV_NOT_ALREADY_FUNDED",
+   "what": "Nomor invoice belum pernah didanai Mekar"
+  },
+  {
+   "check": "INV_DUE_WITHIN_TENOR",
+   "what": "Jatuh tempo invoice dalam tenor fasilitas"
+  },
+  {
+   "check": "INV_ADVANCE_RATE",
+   "what": "Pengajuan dalam 80% nilai invoice"
+  },
+  {
+   "check": "BANK_RUNNING_BALANCE",
+   "what": "42 baris rekening koran konsisten"
+  },
+  {
+   "check": "BUYER_PAYMENTS_IN_BANK",
+   "what": "12 pembayaran dari pembeli"
+  },
+  {
+   "check": "REVENUE_VS_BANK_INFLOW",
+   "what": "Pendapatan 1,04x dana masuk (wajar)"
+  },
+  {
+   "check": "BALANCE_SHEET",
+   "what": "financials_3m"
+  },
+  {
+   "check": "BALANCE_SHEET",
+   "what": "financials_2y"
+  }
+ ],
+ "confirm": [],
+ "severity_counts": {},
+ "verdict": {
+  "code": "clear",
+  "label": "Data jelas: siap analisis kredit",
+  "note": "Dokumen lengkap dan konsisten menurut pemeriksaan ini. Verifikasi eksternal (registri, SLIK, FDC, konfirmasi pembeli) tetap wajib sebelum komite. Keputusan kredit ada pada analis.",
+  "reasons": []
+ },
+ "next_action": "Data jelas: siap analisis kredit",
+ "next_action_note": "Dokumen lengkap dan konsisten menurut pemeriksaan ini. Verifikasi eksternal (registri, SLIK, FDC, konfirmasi pembeli) tetap wajib sebelum komite. Keputusan kredit ada pada analis.",
+ "limit": {
+  "status": "ok",
+  "low": 456000000,
+  "high": 680000000,
+  "binding_low": "Omzet tahunan terendah",
+  "binding_high": "Uang muka invoice",
+  "caps": [
+   {
+    "name": "Uang muka invoice",
+    "strict": 510000000,
+    "standard": 680000000,
+    "how": "60% sampai 80% nilai invoice"
+   },
+   {
+    "name": "Omzet tahunan terendah",
+    "strict": 456000000,
+    "standard": 685000000,
+    "how": "1 sampai 1,5 bulan omzet tahun terendah dari 2 tahun"
+   },
+   {
+    "name": "Batas MOU",
+    "strict": 1000000000,
+    "standard": 1000000000,
+    "how": "nilai maksimum invoice di MOU"
+   },
+   {
+    "name": "Pembayaran pembeli",
+    "strict": 787000000,
+    "standard": 1049000000,
+    "how": "1,5 sampai 2 kali rata-rata pembayaran pembeli per bulan"
+   },
+   {
+    "name": "Maksimum produk",
+    "strict": 2000000000,
+    "standard": 2000000000,
+    "how": "batas produk di RIPLAY"
+   }
+  ],
+  "requested": 680000000,
+  "assumptions": {
+   "advance": [
+    0.6,
+    0.8
+   ],
+   "omzet_months": [
+    1.0,
+    1.5
+   ],
+   "buyer_months": [
+    1.5,
+    2.0
+   ],
+   "product_max": 2000000000
+  },
+  "position": "di dalam rentang",
+  "note": "Rentang konservatif dihitung oleh kode dari angka laporan keuangan yang terverifikasi. Parameter adalah asumsi prototype. Batas bawah memakai parameter ketat, batas atas parameter standar. Analis menetapkan limit akhir."
+ },
+ "memo": {
+  "facts": {
+   "applicant": "PT Arunika Rempah Lestari",
+   "product": "Pendanaan Invoice",
+   "requested": 680000000,
+   "tenor_months": 3,
+   "severity_counts": {},
+   "findings": [],
+   "checks_passed": 35,
+   "verdict": "Data jelas: siap analisis kredit",
+   "limit": {
+    "status": "ok",
+    "low": 456000000,
+    "high": 680000000,
+    "position": "di dalam rentang",
+    "hold": null,
+    "reason": null
+   }
+  },
+  "summary": "PT Arunika Rempah Lestari mengajukan Pendanaan Invoice sebesar Rp680.000.000. Rekomendasi copilot: Data jelas: siap analisis kredit. Rentang plafon konservatif Rp456.000.000 sampai Rp680.000.000; pengajuan di dalam rentang.",
+  "summary_source": "template (offline)",
+  "partner_message": null
+ }
+}

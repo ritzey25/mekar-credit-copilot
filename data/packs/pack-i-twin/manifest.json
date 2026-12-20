@@ -1,0 +1,28 @@
+{
+ "pack_id": "pack-i-twin",
+ "product": "invoice",
+ "label": "Pack I twin - Invoice, tanpa kesalahan ditanam",
+ "application": {
+  "applicant": "PT Arunika Rempah Lestari",
+  "product": "Pendanaan Invoice",
+  "requested_amount": 680000000,
+  "tenor_months": 3,
+  "planned_disbursement": "2026-12-23",
+  "invoice_number": "INV/ARL/2026/12/0512",
+  "purpose": "Modal kerja atas invoice berjalan"
+ },
+ "files": {
+  "company_profile": "01_company_profile.pdf",
+  "akta": "02_akta_sk_menkumham.pdf",
+  "npwp": "03_npwp_nib_skdu.pdf",
+  "nib": "03_npwp_nib_skdu.pdf",
+  "skdu": "03_npwp_nib_skdu.pdf",
+  "ktp": "04_ktp_npwp_pengurus.pdf",
+  "invoice": "05_invoice.pdf",
+  "mou": "06_mou_pembeli.pdf",
+  "bank_statement": "07_rekening_koran.pdf",
+  "financials_3m": "08_laporan_keuangan_3_bulan.pdf",
+  "financials_2y": "09_laporan_keuangan_2_tahun.pdf"
+ },
+ "planted_errors": []
+}

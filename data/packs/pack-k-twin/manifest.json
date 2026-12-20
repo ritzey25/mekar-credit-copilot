@@ -1,0 +1,32 @@
+{
+ "pack_id": "pack-k-twin",
+ "product": "koperasi",
+ "label": "Pack K twin - Koperasi, tanpa kesalahan ditanam",
+ "application": {
+  "applicant": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama",
+  "product": "Pendanaan Koperasi",
+  "requested_amount": 1500000000,
+  "tenor_months": 24,
+  "planned_disbursement": "2027-01-08",
+  "purpose": "Penyaluran pinjaman usaha mikro anggota"
+ },
+ "files": {
+  "company_profile": "01_company_profile.pdf",
+  "brochure": "02_brosur_produk.pdf",
+  "akta_pendirian": "03_akta_pendirian.pdf",
+  "akta_perubahan": "04_akta_perubahan.pdf",
+  "adart": "05_ad_art.pdf",
+  "structure": "06_susunan_pengurus.pdf",
+  "cv": "07_cv_pengurus.pdf",
+  "ktp": "08_ktp_pengurus.pdf",
+  "npwp": "09_npwp_nib_skdu.pdf",
+  "nib": "09_npwp_nib_skdu.pdf",
+  "skdu": "09_npwp_nib_skdu.pdf",
+  "sop_funding": "10_sop_penghimpunan_dana.pdf",
+  "sop_lending": "11_sop_penyaluran_kredit.pdf",
+  "financials_koperasi": "12_laporan_keuangan_koperasi.pdf",
+  "loan_aging": "13_aging_pinjaman.pdf",
+  "rat_report": "14_laporan_rat_2025.pdf"
+ },
+ "planted_errors": []
+}

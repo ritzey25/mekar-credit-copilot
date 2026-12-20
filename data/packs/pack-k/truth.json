@@ -1,0 +1,677 @@
+{
+ "company_profile": {
+  "entity_name": {
+   "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+   "p": 1,
+   "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA"
+  },
+  "address": {
+   "v": "Jl. Melati Dummy No. 21, Kel. Contoh Asri, Kota Contoh 99711",
+   "p": 1,
+   "q": "Jl. Melati Dummy No. 21, Kel. Contoh Asri, Kota Contoh 99711"
+  }
+ },
+ "brochure": {},
+ "akta_pendirian": {
+  "entity_name": {
+   "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+   "p": 1,
+   "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA"
+  },
+  "akta_number": {
+   "v": "07",
+   "p": 1,
+   "q": "07"
+  },
+  "akta_date": {
+   "v": "2015-02-11",
+   "p": 1,
+   "q": "11-02-2015"
+  },
+  "approval_number": {
+   "v": "997/BH/XII.1/II/2015",
+   "p": 2,
+   "q": "997/BH/XII.1/II/2015"
+  }
+ },
+ "akta_perubahan": {
+  "entity_name": {
+   "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+   "p": 1,
+   "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA"
+  },
+  "akta_number": {
+   "v": "19",
+   "p": 1,
+   "q": "19"
+  },
+  "akta_date": {
+   "v": "2025-05-26",
+   "p": 1,
+   "q": "26-05-2025"
+  },
+  "persons": [
+   {
+    "name": {
+     "v": "SRI MULYANI ASTUTI",
+     "p": 1,
+     "q": "SRI MULYANI ASTUTI"
+    },
+    "role": {
+     "v": "Ketua",
+     "p": 1,
+     "q": "Ketua"
+    }
+   },
+   {
+    "name": {
+     "v": "DEWI ANGGRAINI",
+     "p": 1,
+     "q": "DEWI ANGGRAINI"
+    },
+    "role": {
+     "v": "Sekretaris",
+     "p": 1,
+     "q": "Sekretaris"
+    }
+   },
+   {
+    "name": {
+     "v": "SITI NURHALIZA",
+     "p": 1,
+     "q": "SITI NURHALIZA"
+    },
+    "role": {
+     "v": "Bendahara",
+     "p": 1,
+     "q": "Bendahara"
+    }
+   },
+   {
+    "name": {
+     "v": "LESTARI HANDAYANI",
+     "p": 1,
+     "q": "LESTARI HANDAYANI"
+    },
+    "role": {
+     "v": "Ketua Pengawas",
+     "p": 1,
+     "q": "Ketua Pengawas"
+    }
+   },
+   {
+    "name": {
+     "v": "WULAN PERMATASARI",
+     "p": 1,
+     "q": "WULAN PERMATASARI"
+    },
+    "role": {
+     "v": "Anggota Pengawas",
+     "p": 1,
+     "q": "Anggota Pengawas"
+    }
+   },
+   {
+    "name": {
+     "v": "AGUS SETIAWAN",
+     "p": 1,
+     "q": "AGUS SETIAWAN"
+    },
+    "role": {
+     "v": "Anggota Pengawas",
+     "p": 1,
+     "q": "Anggota Pengawas"
+    }
+   }
+  ],
+  "approval_number": {
+   "v": "AHU-9911873.AH.01.27.TAHUN 2025",
+   "p": 1,
+   "q": "AHU-9911873.AH.01.27.TAHUN 2025"
+  }
+ },
+ "adart": {},
+ "structure": {
+  "persons": [
+   {
+    "name": {
+     "v": "Ratna Kusumawardani",
+     "p": 1,
+     "q": "Ratna Kusumawardani"
+    },
+    "role": {
+     "v": "Ketua",
+     "p": 1,
+     "q": "Ketua"
+    }
+   },
+   {
+    "name": {
+     "v": "Dewi Anggraini",
+     "p": 1,
+     "q": "Dewi Anggraini"
+    },
+    "role": {
+     "v": "Sekretaris",
+     "p": 1,
+     "q": "Sekretaris"
+    }
+   },
+   {
+    "name": {
+     "v": "Siti Nurhaliza",
+     "p": 1,
+     "q": "Siti Nurhaliza"
+    },
+    "role": {
+     "v": "Bendahara",
+     "p": 1,
+     "q": "Bendahara"
+    }
+   },
+   {
+    "name": {
+     "v": "Lestari Handayani",
+     "p": 1,
+     "q": "Lestari Handayani"
+    },
+    "role": {
+     "v": "Ketua Pengawas",
+     "p": 1,
+     "q": "Ketua Pengawas"
+    }
+   },
+   {
+    "name": {
+     "v": "Wulan Permatasari",
+     "p": 1,
+     "q": "Wulan Permatasari"
+    },
+    "role": {
+     "v": "Anggota Pengawas",
+     "p": 1,
+     "q": "Anggota Pengawas"
+    }
+   },
+   {
+    "name": {
+     "v": "Agus Setiawan",
+     "p": 1,
+     "q": "Agus Setiawan"
+    },
+    "role": {
+     "v": "Anggota Pengawas",
+     "p": 1,
+     "q": "Anggota Pengawas"
+    }
+   },
+   {
+    "name": {
+     "v": "Yuliana Pratiwi",
+     "p": 1,
+     "q": "Yuliana Pratiwi"
+    },
+    "role": {
+     "v": "Manajer",
+     "p": 1,
+     "q": "Manajer"
+    }
+   }
+  ]
+ },
+ "cv": {
+  "persons": [
+   {
+    "name": {
+     "v": "Ratna Kusumawardani",
+     "p": 1,
+     "q": "Ratna Kusumawardani"
+    },
+    "role": {
+     "v": "Ketua",
+     "p": 1,
+     "q": "Ketua"
+    }
+   },
+   {
+    "name": {
+     "v": "Dewi Anggraini",
+     "p": 2,
+     "q": "Dewi Anggraini"
+    },
+    "role": {
+     "v": "Sekretaris",
+     "p": 2,
+     "q": "Sekretaris"
+    }
+   },
+   {
+    "name": {
+     "v": "Siti Nurhalizah",
+     "p": 3,
+     "q": "Siti Nurhalizah"
+    },
+    "role": {
+     "v": "Bendahara",
+     "p": 3,
+     "q": "Bendahara"
+    }
+   },
+   {
+    "name": {
+     "v": "Lestari Handayani",
+     "p": 4,
+     "q": "Lestari Handayani"
+    },
+    "role": {
+     "v": "Ketua Pengawas",
+     "p": 4,
+     "q": "Ketua Pengawas"
+    }
+   },
+   {
+    "name": {
+     "v": "Wulan Permatasari",
+     "p": 5,
+     "q": "Wulan Permatasari"
+    },
+    "role": {
+     "v": "Anggota Pengawas",
+     "p": 5,
+     "q": "Anggota Pengawas"
+    }
+   },
+   {
+    "name": {
+     "v": "Agus Setiawan",
+     "p": 6,
+     "q": "Agus Setiawan"
+    },
+    "role": {
+     "v": "Anggota Pengawas",
+     "p": 6,
+     "q": "Anggota Pengawas"
+    }
+   },
+   {
+    "name": {
+     "v": "Yuliana Pratiwi",
+     "p": 7,
+     "q": "Yuliana Pratiwi"
+    },
+    "role": {
+     "v": "Manajer",
+     "p": 7,
+     "q": "Manajer"
+    }
+   }
+  ]
+ },
+ "ktp": {
+  "persons": [
+   {
+    "nik": {
+     "v": "9971014904750011",
+     "p": 1,
+     "q": "9971014904750011"
+    },
+    "name": {
+     "v": "RATNA KUSUMAWARDANI",
+     "p": 1,
+     "q": "RATNA KUSUMAWARDANI"
+    },
+    "birth": {
+     "v": "1975-04-09",
+     "p": 1,
+     "q": "KOTA CONTOH, 09-04-1975"
+    },
+    "gender": {
+     "v": "PEREMPUAN",
+     "p": 1,
+     "q": "PEREMPUAN"
+    },
+    "address": {
+     "v": "JL. KENANGA DUMMY NO. 8",
+     "p": 1,
+     "q": "JL. KENANGA DUMMY NO. 8"
+    },
+    "role": {
+     "v": "Ketua",
+     "p": 1,
+     "q": "Ketua"
+    }
+   },
+   {
+    "nik": {
+     "v": "9971016708810012",
+     "p": 1,
+     "q": "9971016708810012"
+    },
+    "name": {
+     "v": "DEWI ANGGRAINI",
+     "p": 1,
+     "q": "DEWI ANGGRAINI"
+    },
+    "birth": {
+     "v": "1981-08-27",
+     "p": 1,
+     "q": "KOTA CONTOH, 27-08-1981"
+    },
+    "gender": {
+     "v": "PEREMPUAN",
+     "p": 1,
+     "q": "PEREMPUAN"
+    },
+    "address": {
+     "v": "JL. KENANGA DUMMY NO. 8",
+     "p": 1,
+     "q": "JL. KENANGA DUMMY NO. 8"
+    },
+    "role": {
+     "v": "Sekretaris",
+     "p": 1,
+     "q": "Sekretaris"
+    }
+   },
+   {
+    "nik": {
+     "v": "9971011203850013",
+     "p": 2,
+     "q": "9971011203850013"
+    },
+    "name": {
+     "v": "SITI NURHALIZA",
+     "p": 2,
+     "q": "SITI NURHALIZA"
+    },
+    "birth": {
+     "v": "1985-03-12",
+     "p": 2,
+     "q": "KOTA CONTOH, 12-03-1985"
+    },
+    "gender": {
+     "v": "PEREMPUAN",
+     "p": 2,
+     "q": "PEREMPUAN"
+    },
+    "address": {
+     "v": "JL. KENANGA DUMMY NO. 8",
+     "p": 2,
+     "q": "JL. KENANGA DUMMY NO. 8"
+    },
+    "role": {
+     "v": "Bendahara",
+     "p": 2,
+     "q": "Bendahara"
+    }
+   },
+   {
+    "nik": {
+     "v": "9971017011680014",
+     "p": 2,
+     "q": "9971017011680014"
+    },
+    "name": {
+     "v": "LESTARI HANDAYANI",
+     "p": 2,
+     "q": "LESTARI HANDAYANI"
+    },
+    "birth": {
+     "v": "1968-11-30",
+     "p": 2,
+     "q": "KOTA CONTOH, 30-11-1968"
+    },
+    "gender": {
+     "v": "PEREMPUAN",
+     "p": 2,
+     "q": "PEREMPUAN"
+    },
+    "address": {
+     "v": "JL. KENANGA DUMMY NO. 8",
+     "p": 2,
+     "q": "JL. KENANGA DUMMY NO. 8"
+    },
+    "role": {
+     "v": "Ketua Pengawas",
+     "p": 2,
+     "q": "Ketua Pengawas"
+    }
+   },
+   {
+    "nik": {
+     "v": "9971015701790015",
+     "p": 3,
+     "q": "9971015701790015"
+    },
+    "name": {
+     "v": "WULAN PERMATASARI",
+     "p": 3,
+     "q": "WULAN PERMATASARI"
+    },
+    "birth": {
+     "v": "1979-01-17",
+     "p": 3,
+     "q": "KOTA CONTOH, 17-01-1979"
+    },
+    "gender": {
+     "v": "PEREMPUAN",
+     "p": 3,
+     "q": "PEREMPUAN"
+    },
+    "address": {
+     "v": "JL. KENANGA DUMMY NO. 8",
+     "p": 3,
+     "q": "JL. KENANGA DUMMY NO. 8"
+    },
+    "role": {
+     "v": "Anggota Pengawas",
+     "p": 3,
+     "q": "Anggota Pengawas"
+    }
+   },
+   {
+    "nik": {
+     "v": "9971010507770099",
+     "p": 3,
+     "q": "9971010507770099"
+    },
+    "name": {
+     "v": "AGUS SETIAWAN",
+     "p": 3,
+     "q": "AGUS SETIAWAN"
+    },
+    "birth": {
+     "v": "1977-07-05",
+     "p": 3,
+     "q": "KOTA CONTOH, 05-07-1977"
+    },
+    "gender": {
+     "v": "LAKI-LAKI",
+     "p": 3,
+     "q": "LAKI-LAKI"
+    },
+    "address": {
+     "v": "JL. KENANGA DUMMY NO. 8",
+     "p": 3,
+     "q": "JL. KENANGA DUMMY NO. 8"
+    },
+    "role": {
+     "v": "Anggota Pengawas",
+     "p": 3,
+     "q": "Anggota Pengawas"
+    }
+   },
+   {
+    "nik": {
+     "v": "9971014209880017",
+     "p": 4,
+     "q": "9971014209880017"
+    },
+    "name": {
+     "v": "YULIANA PRATIWI",
+     "p": 4,
+     "q": "YULIANA PRATIWI"
+    },
+    "birth": {
+     "v": "1988-09-02",
+     "p": 4,
+     "q": "KOTA CONTOH, 02-09-1988"
+    },
+    "gender": {
+     "v": "PEREMPUAN",
+     "p": 4,
+     "q": "PEREMPUAN"
+    },
+    "address": {
+     "v": "JL. KENANGA DUMMY NO. 8",
+     "p": 4,
+     "q": "JL. KENANGA DUMMY NO. 8"
+    },
+    "role": {
+     "v": "Manajer",
+     "p": 4,
+     "q": "Manajer"
+    }
+   }
+  ]
+ },
+ "npwp": {
+  "npwp": {
+   "v": "0923456789012000",
+   "p": 1,
+   "q": "0923456789012000"
+  },
+  "entity_name": {
+   "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+   "p": 1,
+   "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA"
+  }
+ },
+ "nib": {
+  "nib": {
+   "v": "992000765432",
+   "p": 2,
+   "q": "992000765432"
+  },
+  "entity_name": {
+   "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+   "p": 2,
+   "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA"
+  }
+ },
+ "skdu": {
+  "number": {
+   "v": "503/1132/SKDU/2026",
+   "p": 3,
+   "q": "503/1132/SKDU/2026"
+  },
+  "entity_name": {
+   "v": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama",
+   "p": 3,
+   "q": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama"
+  },
+  "valid_until": {
+   "v": "2027-03-31",
+   "p": 3,
+   "q": "31 Maret 2027"
+  }
+ },
+ "sop_funding": {
+  "title": {
+   "v": "SOP PENGHIMPUNAN DANA",
+   "p": 1,
+   "q": "SOP PENGHIMPUNAN DANA"
+  }
+ },
+ "financials_koperasi": {
+  "total_assets_2025": {
+   "v": 24800000000,
+   "p": 1,
+   "q": "24.800.000.000"
+  },
+  "member_loans_2025": {
+   "v": 18600000000,
+   "p": 1,
+   "q": "18.600.000.000"
+  },
+  "member_savings_2025": {
+   "v": 17100000000,
+   "p": 1,
+   "q": "17.100.000.000"
+  },
+  "total_liabilities_2025": {
+   "v": 18300000000,
+   "p": 1,
+   "q": "18.300.000.000"
+  },
+  "total_equity_2025": {
+   "v": 6500000000,
+   "p": 1,
+   "q": "6.500.000.000"
+  },
+  "service_income_2025": {
+   "v": 3900000000,
+   "p": 1,
+   "q": "3.900.000.000"
+  },
+  "shu_2025": {
+   "v": 1350000000,
+   "p": 1,
+   "q": "1.350.000.000"
+  },
+  "shu_2024": {
+   "v": 1180000000,
+   "p": 1,
+   "q": "1.180.000.000"
+  }
+ },
+ "loan_aging": {
+  "lancar": {
+   "v": 14700000000,
+   "p": 1,
+   "q": "14.700.000.000"
+  },
+  "dpk": {
+   "v": 950000000,
+   "p": 1,
+   "q": "950.000.000"
+  },
+  "kurang_lancar": {
+   "v": 350000000,
+   "p": 1,
+   "q": "350.000.000"
+  },
+  "diragukan": {
+   "v": 220000000,
+   "p": 1,
+   "q": "220.000.000"
+  },
+  "macet": {
+   "v": 180000000,
+   "p": 1,
+   "q": "180.000.000"
+  },
+  "total": {
+   "v": 16400000000,
+   "p": 1,
+   "q": "16.400.000.000"
+  }
+ },
+ "rat_report": {
+  "book_year": {
+   "v": 2025,
+   "p": 1,
+   "q": "2025"
+  },
+  "rat_date": {
+   "v": "2026-03-21",
+   "p": 1,
+   "q": "21-03-2026"
+  },
+  "attendance": {
+   "v": "1.612 dari 2.340 anggota",
+   "p": 1,
+   "q": "1.612 dari 2.340 anggota"
+  }
+ }
+}
