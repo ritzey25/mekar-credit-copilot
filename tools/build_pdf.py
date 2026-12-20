@@ -1,7 +1,7 @@
 """Render the submission Markdown files to A4 PDFs (headings, paragraphs, lists, tables, bold).
 
-python tools/build_pdf.py                      -> submission/NOTE.pdf, submission/STRATEGY.pdf
-python tools/build_pdf.py --fill "not run"     -> Plan A: replace every {{LIVE: ...}} placeholder with this text
+python tools/build_pdf.py                      -> one PDF per submission/*.md (NOTE_ID, NOTE_EN, STRATEGY_ID, STRATEGY_EN)
+python tools/build_pdf.py --plan-a             -> Plan A (no live runs): placeholders become "tidak dijalankan" / "not run"
 """
 import glob, os, re, sys
 
@@ -10,14 +10,14 @@ from reportlab.lib.colors import HexColor
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import cm
-from reportlab.platypus import ListFlowable, ListItem, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import HRFlowable, ListFlowable, ListItem, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BRAND, INK, MUTED, TINT, LINE = HexColor("#A8331B"), HexColor("#212529"), HexColor("#5C636A"), HexColor("#FFEAE5"), HexColor("#E3DFDB")
 S = {
     "h1": ParagraphStyle("h1", fontName="Helvetica-Bold", fontSize=15, leading=19, textColor=INK, spaceAfter=3),
-    "by": ParagraphStyle("by", fontName="Helvetica", fontSize=8.5, leading=11, textColor=MUTED, spaceAfter=6),
-    "h2": ParagraphStyle("h2", fontName="Helvetica-Bold", fontSize=11.5, leading=14, textColor=BRAND, spaceBefore=6, spaceAfter=3),
+    "by": ParagraphStyle("by", fontName="Helvetica", fontSize=9.5, leading=12.5, textColor=INK),
+    "h2": ParagraphStyle("h2", fontName="Helvetica-Bold", fontSize=11.5, leading=14, textColor=INK, spaceBefore=7, spaceAfter=3),
     "p": ParagraphStyle("p", fontName="Helvetica", fontSize=11, leading=13.8, textColor=INK, spaceAfter=4),
     "li": ParagraphStyle("li", fontName="Helvetica", fontSize=11, leading=13.8, textColor=INK),
     "td": ParagraphStyle("td", fontName="Helvetica", fontSize=9, leading=11, textColor=INK),
@@ -37,8 +37,9 @@ def table(rows, width):
     first = 0.34 if n == 2 else 0.30 if n == 3 else 0.22
     widths = [width * first] + [width * (1 - first) / (n - 1)] * (n - 1)
     t = Table(cells, colWidths=widths, repeatRows=1)
-    t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, 0), TINT), ("GRID", (0, 0), (-1, -1), 0.4, LINE),
-                           ("VALIGN", (0, 0), (-1, -1), "TOP"), ("TOPPADDING", (0, 0), (-1, -1), 2.5),
+    t.setStyle(TableStyle([("LINEABOVE", (0, 0), (-1, 0), 0.8, INK), ("LINEBELOW", (0, 0), (-1, 0), 0.8, INK),
+                           ("LINEBELOW", (0, 1), (-1, -1), 0.3, LINE), ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                           ("LEFTPADDING", (0, 0), (-1, -1), 3), ("TOPPADDING", (0, 0), (-1, -1), 2.5),
                            ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5)]))
     return t
 
@@ -65,7 +66,7 @@ def build(md_path, fill=None):
         if rows:
             flow.append(table(rows, doc.width)); flow.append(Spacer(1, 5)); rows.clear()
 
-    first_line = True
+    byline = False
     for line in text.splitlines():
         s = line.strip()
         if s.startswith("|"):
@@ -77,13 +78,16 @@ def build(md_path, fill=None):
         if rows:
             flush()
         if not s:
+            if byline == "open":  # the lines under the title are a plain list (name, date, links), closed by a thin rule
+                flow.append(Spacer(1, 4)); flow.append(HRFlowable(width="100%", thickness=0.6, color=LINE, spaceAfter=4))
+                byline = False
             flush(); continue
         if s.startswith("# "):
-            flush(); flow.append(Paragraph(inline(s[2:]), S["h1"])); first_line = True; continue
+            flush(); flow.append(Paragraph(inline(s[2:]), S["h1"])); byline = "wait"; continue
+        if byline:
+            flow.append(Paragraph(inline(s), S["by"])); byline = "open"; continue
         if s.startswith("## "):
             flush(); flow.append(Paragraph(inline(s[3:]), S["h2"])); continue
-        if first_line and flow and not para:
-            flow.append(Paragraph(inline(s), S["by"])); first_line = False; continue
         m = re.match(r"^(\d+)\.\s+(.*)", s)
         if s.startswith("- ") or m:
             if para:
@@ -93,10 +97,12 @@ def build(md_path, fill=None):
         para.append(s)
     flush()
 
+    page_word = "hal." if md_path.endswith("_ID.md") else "page"
+
     def footer(c, d):
         c.setFont("Helvetica", 7.5); c.setFillColor(MUTED)
-        c.drawString(1.7 * cm, 0.9 * cm, "MEKAR Credit Copilot · Dicky Haarits Zairul · all data in the prototype is dummy")
-        c.drawRightString(A4[0] - 1.7 * cm, 0.9 * cm, f"{d.page}")
+        c.drawString(1.7 * cm, 0.9 * cm, "Dicky Haarits Zairul, Mekar Product Test")
+        c.drawRightString(A4[0] - 1.7 * cm, 0.9 * cm, f"{page_word} {d.page}")
 
     doc.build(flow, onFirstPage=footer, onLaterPages=footer)
     pages = len(PdfReader(out).pages)
@@ -105,6 +111,6 @@ def build(md_path, fill=None):
 
 
 if __name__ == "__main__":
-    fill = sys.argv[sys.argv.index("--fill") + 1] if "--fill" in sys.argv else None
+    plan_a = "--plan-a" in sys.argv
     for p in sorted(glob.glob(os.path.join(ROOT, "submission", "*.md"))):
-        build(p, fill)
+        build(p, ("tidak dijalankan" if p.endswith("_ID.md") else "not run") if plan_a else None)
