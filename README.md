@@ -3,7 +3,8 @@
 A prototype for the Mekar Product Test (Option B). It helps a Mekar credit analyst review **Pendanaan Invoice** and **Pendanaan Koperasi** application packs: the AI reads the documents, code runs the checks, and the analyst decides.
 
 * **Site (stored results):** https://ritzey25.github.io/mekar-credit-copilot/
-* **Live demo (free server, sleeps when idle, about 1 minute to wake):** set up from `render.yaml`, see `RUNBOOK.md`
+* **Live demo with "Run live":** a free Render service built from `render.yaml` (sleeps when idle, about 1 minute to wake)
+* **Submission documents:** `submission/` (Bahasa main, English extra)
 * **Code:** https://github.com/ritzey25/mekar-credit-copilot
 
 > All data in this repo is fictional and marked **DATA DUMMY**. NIK-like numbers use province code 99, which does not exist, so they cannot match a real person.
@@ -55,6 +56,7 @@ For Koperasi, the pack includes three documents beyond today's RIPLAY list: fina
 ## Run locally
 
 ```bash
+python3.12 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt        # plus Tesseract with the Indonesian language: brew install tesseract tesseract-lang
 cp .env.example .env                   # put your Gemini key in .env (never commit it)
 python tests/test_checks.py            # offline regression test, expect "ok"

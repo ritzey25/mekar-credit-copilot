@@ -1,0 +1,1303 @@
+{
+ "pack_id": "pack-k-twin",
+ "label": "Pack K twin - Koperasi, tanpa kesalahan ditanam",
+ "product": "koperasi",
+ "application": {
+  "applicant": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama",
+  "product": "Pendanaan Koperasi",
+  "requested_amount": 1500000000,
+  "tenor_months": 24,
+  "planned_disbursement": "2027-01-08",
+  "purpose": "Penyaluran pinjaman usaha mikro anggota"
+ },
+ "run_at": "2026-12-20T19:05:36+00:00",
+ "mode": "offline",
+ "versions": {
+  "ruleset": "2026-12-20.1",
+  "extractor": "offline (truth file, no model)",
+  "model": null
+ },
+ "file_sha256": {
+  "01_company_profile.pdf": "37c946b0017f517671a241923d5058a1de7690a985159148fc1e01c3169d782c",
+  "02_brosur_produk.pdf": "29e6940e20259f424b5b618716ede575d2e5eb23bfb8f78b7cafc137994defbe",
+  "03_akta_pendirian.pdf": "f5b32359137b46fad87ccfdf3791914721ecb5bd1c591c71f26b641c5a3448de",
+  "04_akta_perubahan.pdf": "68b352e9591bc316518b15523cd91df7969cb2ceb2d852363d9dd005118206aa",
+  "05_ad_art.pdf": "9763cec6201ec145c276d6908394de23bcf825dfd3db933c1cc6706441cf85ab",
+  "06_susunan_pengurus.pdf": "aac6f115024e560f36ce0b05fefdb4ec6799ad45ae3441b6f2248ca810082a36",
+  "07_cv_pengurus.pdf": "bb855d60222d65456303480e5aa2209c8c6e49b00245430e7a7ad760f84c1894",
+  "08_ktp_pengurus.pdf": "f405535b40fb5dba0175a6af4edc35c7a61295b3cc687f356ed6e265678dff85",
+  "09_npwp_nib_skdu.pdf": "f97277ecdd9dcef1e42991a304b5d16cb92d5aaacaa656fc6d9a967c95d75e39",
+  "10_sop_penghimpunan_dana.pdf": "0eb36378c31691f21dbea65c35f2a0df2f51932fb142696474ee32a7c4ea00ab",
+  "11_sop_penyaluran_kredit.pdf": "2f868b733b4099fec2e0e9efe43093ac8602f0ce319aefbd57aa1ad6e610b9c5",
+  "12_laporan_keuangan_koperasi.pdf": "3f0c5055671e3bcf7f8f4c3b77b9da72c0047d7aa018303e798c4a5b34010b67",
+  "13_aging_pinjaman.pdf": "37835d56e5922da605ae38158e3dacda750b18bd9918df565bf7d645e8479915",
+  "14_laporan_rat_2025.pdf": "0756e4f3aa0bbafb66b6a9818b2cfb05d902279af2eab1ddf37db8aaf0ae371a"
+ },
+ "cost": {
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.4
+ },
+ "extraction": {
+  "slots": {
+   "company_profile": {
+    "file": "01_company_profile.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "entity_name": {
+      "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "p": 1,
+      "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "c": 0.9,
+      "ok": true
+     },
+     "address": {
+      "v": "Jl. Melati Dummy No. 21, Kel. Contoh Asri, Kota Contoh 99711",
+      "p": 1,
+      "q": "Jl. Melati Dummy No. 21, Kel. Contoh Asri, Kota Contoh 99711",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "brochure": {
+    "file": "02_brosur_produk.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {}
+   },
+   "akta_pendirian": {
+    "file": "03_akta_pendirian.pdf",
+    "scan": true,
+    "pages": 2,
+    "fields": {
+     "entity_name": {
+      "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "p": 1,
+      "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "c": 0.9,
+      "ok": true
+     },
+     "akta_number": {
+      "v": "07",
+      "p": 1,
+      "q": "07",
+      "c": 0.9,
+      "ok": true
+     },
+     "akta_date": {
+      "v": "2015-02-11",
+      "p": 1,
+      "q": "11-02-2015",
+      "c": 0.9,
+      "ok": true
+     },
+     "approval_number": {
+      "v": "997/BH/XII.1/II/2015",
+      "p": 2,
+      "q": "997/BH/XII.1/II/2015",
+      "c": 0.4,
+      "ok": false
+     }
+    }
+   },
+   "akta_perubahan": {
+    "file": "04_akta_perubahan.pdf",
+    "scan": true,
+    "pages": 1,
+    "fields": {
+     "entity_name": {
+      "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "p": 1,
+      "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "c": 0.9,
+      "ok": true
+     },
+     "akta_number": {
+      "v": "19",
+      "p": 1,
+      "q": "19",
+      "c": 0.9,
+      "ok": true
+     },
+     "akta_date": {
+      "v": "2025-05-26",
+      "p": 1,
+      "q": "26-05-2025",
+      "c": 0.9,
+      "ok": true
+     },
+     "persons": [
+      {
+       "name": {
+        "v": "RATNA KUSUMAWARDANI",
+        "p": 1,
+        "q": "RATNA KUSUMAWARDANI",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Ketua",
+        "p": 1,
+        "q": "Ketua",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "DEWI ANGGRAINI",
+        "p": 1,
+        "q": "DEWI ANGGRAINI",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Sekretaris",
+        "p": 1,
+        "q": "Sekretaris",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "SITI NURHALIZA",
+        "p": 1,
+        "q": "SITI NURHALIZA",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Bendahara",
+        "p": 1,
+        "q": "Bendahara",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "LESTARI HANDAYANI",
+        "p": 1,
+        "q": "LESTARI HANDAYANI",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Ketua Pengawas",
+        "p": 1,
+        "q": "Ketua Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "WULAN PERMATASARI",
+        "p": 1,
+        "q": "WULAN PERMATASARI",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Anggota Pengawas",
+        "p": 1,
+        "q": "Anggota Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "AGUS SETIAWAN",
+        "p": 1,
+        "q": "AGUS SETIAWAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Anggota Pengawas",
+        "p": 1,
+        "q": "Anggota Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      }
+     ],
+     "approval_number": {
+      "v": "AHU-9911873.AH.01.27.TAHUN 2025",
+      "p": 1,
+      "q": "AHU-9911873.AH.01.27.TAHUN 2025",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "adart": {
+    "file": "05_ad_art.pdf",
+    "scan": false,
+    "pages": 2,
+    "fields": {
+     "approval_number": {
+      "v": "AHU-9911873.AH.01.27.TAHUN 2025",
+      "p": 2,
+      "q": "AHU-9911873.AH.01.27.TAHUN 2025",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "structure": {
+    "file": "06_susunan_pengurus.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "persons": [
+      {
+       "name": {
+        "v": "Ratna Kusumawardani",
+        "p": 1,
+        "q": "Ratna Kusumawardani",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Ketua",
+        "p": 1,
+        "q": "Ketua",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Dewi Anggraini",
+        "p": 1,
+        "q": "Dewi Anggraini",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Sekretaris",
+        "p": 1,
+        "q": "Sekretaris",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Siti Nurhaliza",
+        "p": 1,
+        "q": "Siti Nurhaliza",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Bendahara",
+        "p": 1,
+        "q": "Bendahara",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Lestari Handayani",
+        "p": 1,
+        "q": "Lestari Handayani",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Ketua Pengawas",
+        "p": 1,
+        "q": "Ketua Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Wulan Permatasari",
+        "p": 1,
+        "q": "Wulan Permatasari",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Anggota Pengawas",
+        "p": 1,
+        "q": "Anggota Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Agus Setiawan",
+        "p": 1,
+        "q": "Agus Setiawan",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Anggota Pengawas",
+        "p": 1,
+        "q": "Anggota Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Yuliana Pratiwi",
+        "p": 1,
+        "q": "Yuliana Pratiwi",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Manajer",
+        "p": 1,
+        "q": "Manajer",
+        "c": 0.9,
+        "ok": true
+       }
+      }
+     ]
+    }
+   },
+   "cv": {
+    "file": "07_cv_pengurus.pdf",
+    "scan": false,
+    "pages": 7,
+    "fields": {
+     "persons": [
+      {
+       "name": {
+        "v": "Ratna Kusumawardani",
+        "p": 1,
+        "q": "Ratna Kusumawardani",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Ketua",
+        "p": 1,
+        "q": "Ketua",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Dewi Anggraini",
+        "p": 2,
+        "q": "Dewi Anggraini",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Sekretaris",
+        "p": 2,
+        "q": "Sekretaris",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Siti Nurhaliza",
+        "p": 3,
+        "q": "Siti Nurhaliza",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Bendahara",
+        "p": 3,
+        "q": "Bendahara",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Lestari Handayani",
+        "p": 4,
+        "q": "Lestari Handayani",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Ketua Pengawas",
+        "p": 4,
+        "q": "Ketua Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Wulan Permatasari",
+        "p": 5,
+        "q": "Wulan Permatasari",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Anggota Pengawas",
+        "p": 5,
+        "q": "Anggota Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Agus Setiawan",
+        "p": 6,
+        "q": "Agus Setiawan",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Anggota Pengawas",
+        "p": 6,
+        "q": "Anggota Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "name": {
+        "v": "Yuliana Pratiwi",
+        "p": 7,
+        "q": "Yuliana Pratiwi",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Manajer",
+        "p": 7,
+        "q": "Manajer",
+        "c": 0.9,
+        "ok": true
+       }
+      }
+     ]
+    }
+   },
+   "ktp": {
+    "file": "08_ktp_pengurus.pdf",
+    "scan": false,
+    "pages": 4,
+    "fields": {
+     "persons": [
+      {
+       "nik": {
+        "v": "9971014904750011",
+        "p": 1,
+        "q": "9971014904750011",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "RATNA KUSUMAWARDANI",
+        "p": 1,
+        "q": "RATNA KUSUMAWARDANI",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1975-04-09",
+        "p": 1,
+        "q": "KOTA CONTOH, 09-04-1975",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "PEREMPUAN",
+        "p": 1,
+        "q": "PEREMPUAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 1,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Ketua",
+        "p": 1,
+        "q": "Ketua",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "nik": {
+        "v": "9971016708810012",
+        "p": 1,
+        "q": "9971016708810012",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "DEWI ANGGRAINI",
+        "p": 1,
+        "q": "DEWI ANGGRAINI",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1981-08-27",
+        "p": 1,
+        "q": "KOTA CONTOH, 27-08-1981",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "PEREMPUAN",
+        "p": 1,
+        "q": "PEREMPUAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 1,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Sekretaris",
+        "p": 1,
+        "q": "Sekretaris",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "nik": {
+        "v": "9971015203850013",
+        "p": 2,
+        "q": "9971015203850013",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "SITI NURHALIZA",
+        "p": 2,
+        "q": "SITI NURHALIZA",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1985-03-12",
+        "p": 2,
+        "q": "KOTA CONTOH, 12-03-1985",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "PEREMPUAN",
+        "p": 2,
+        "q": "PEREMPUAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 2,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Bendahara",
+        "p": 2,
+        "q": "Bendahara",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "nik": {
+        "v": "9971017011680014",
+        "p": 2,
+        "q": "9971017011680014",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "LESTARI HANDAYANI",
+        "p": 2,
+        "q": "LESTARI HANDAYANI",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1968-11-30",
+        "p": 2,
+        "q": "KOTA CONTOH, 30-11-1968",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "PEREMPUAN",
+        "p": 2,
+        "q": "PEREMPUAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 2,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Ketua Pengawas",
+        "p": 2,
+        "q": "Ketua Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "nik": {
+        "v": "9971015701790015",
+        "p": 3,
+        "q": "9971015701790015",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "WULAN PERMATASARI",
+        "p": 3,
+        "q": "WULAN PERMATASARI",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1979-01-17",
+        "p": 3,
+        "q": "KOTA CONTOH, 17-01-1979",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "PEREMPUAN",
+        "p": 3,
+        "q": "PEREMPUAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 3,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Anggota Pengawas",
+        "p": 3,
+        "q": "Anggota Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "nik": {
+        "v": "9971010507770016",
+        "p": 3,
+        "q": "9971010507770016",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "AGUS SETIAWAN",
+        "p": 3,
+        "q": "AGUS SETIAWAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1977-07-05",
+        "p": 3,
+        "q": "KOTA CONTOH, 05-07-1977",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "LAKI-LAKI",
+        "p": 3,
+        "q": "LAKI-LAKI",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 3,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Anggota Pengawas",
+        "p": 3,
+        "q": "Anggota Pengawas",
+        "c": 0.9,
+        "ok": true
+       }
+      },
+      {
+       "nik": {
+        "v": "9971014209880017",
+        "p": 4,
+        "q": "9971014209880017",
+        "c": 0.9,
+        "ok": true
+       },
+       "name": {
+        "v": "YULIANA PRATIWI",
+        "p": 4,
+        "q": "YULIANA PRATIWI",
+        "c": 0.9,
+        "ok": true
+       },
+       "birth": {
+        "v": "1988-09-02",
+        "p": 4,
+        "q": "KOTA CONTOH, 02-09-1988",
+        "c": 0.9,
+        "ok": true
+       },
+       "gender": {
+        "v": "PEREMPUAN",
+        "p": 4,
+        "q": "PEREMPUAN",
+        "c": 0.9,
+        "ok": true
+       },
+       "address": {
+        "v": "JL. KENANGA DUMMY NO. 8",
+        "p": 4,
+        "q": "JL. KENANGA DUMMY NO. 8",
+        "c": 0.9,
+        "ok": true
+       },
+       "role": {
+        "v": "Manajer",
+        "p": 4,
+        "q": "Manajer",
+        "c": 0.9,
+        "ok": true
+       }
+      }
+     ]
+    }
+   },
+   "npwp": {
+    "file": "09_npwp_nib_skdu.pdf",
+    "scan": false,
+    "pages": 3,
+    "fields": {
+     "npwp": {
+      "v": "0923456789012000",
+      "p": 1,
+      "q": "0923456789012000",
+      "c": 0.9,
+      "ok": true
+     },
+     "entity_name": {
+      "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "p": 1,
+      "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "nib": {
+    "file": "09_npwp_nib_skdu.pdf",
+    "scan": false,
+    "pages": 3,
+    "fields": {
+     "nib": {
+      "v": "9920007654321",
+      "p": 2,
+      "q": "9920007654321",
+      "c": 0.9,
+      "ok": true
+     },
+     "entity_name": {
+      "v": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "p": 2,
+      "q": "KOPERASI SIMPAN PINJAM SRIKANDI TUMBUH BERSAMA",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "skdu": {
+    "file": "09_npwp_nib_skdu.pdf",
+    "scan": false,
+    "pages": 3,
+    "fields": {
+     "number": {
+      "v": "503/1132/SKDU/2026",
+      "p": 3,
+      "q": "503/1132/SKDU/2026",
+      "c": 0.9,
+      "ok": true
+     },
+     "entity_name": {
+      "v": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama",
+      "p": 3,
+      "q": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama",
+      "c": 0.9,
+      "ok": true
+     },
+     "valid_until": {
+      "v": "2027-03-31",
+      "p": 3,
+      "q": "31 Maret 2027",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "sop_funding": {
+    "file": "10_sop_penghimpunan_dana.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "title": {
+      "v": "SOP PENGHIMPUNAN DANA",
+      "p": 1,
+      "q": "SOP PENGHIMPUNAN DANA",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "sop_lending": {
+    "file": "11_sop_penyaluran_kredit.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "title": {
+      "v": "SOP PENYALURAN PINJAMAN",
+      "p": 1,
+      "q": "SOP PENYALURAN PINJAMAN",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "financials_koperasi": {
+    "file": "12_laporan_keuangan_koperasi.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "total_assets_2025": {
+      "v": 24800000000,
+      "p": 1,
+      "q": "24.800.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "member_loans_2025": {
+      "v": 18600000000,
+      "p": 1,
+      "q": "18.600.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "member_savings_2025": {
+      "v": 17100000000,
+      "p": 1,
+      "q": "17.100.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "total_liabilities_2025": {
+      "v": 18300000000,
+      "p": 1,
+      "q": "18.300.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "total_equity_2025": {
+      "v": 6500000000,
+      "p": 1,
+      "q": "6.500.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "service_income_2025": {
+      "v": 3900000000,
+      "p": 1,
+      "q": "3.900.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "shu_2025": {
+      "v": 1350000000,
+      "p": 1,
+      "q": "1.350.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "shu_2024": {
+      "v": 1180000000,
+      "p": 1,
+      "q": "1.180.000.000",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "loan_aging": {
+    "file": "13_aging_pinjaman.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "lancar": {
+      "v": 16900000000,
+      "p": 1,
+      "q": "16.900.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "dpk": {
+      "v": 950000000,
+      "p": 1,
+      "q": "950.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "kurang_lancar": {
+      "v": 350000000,
+      "p": 1,
+      "q": "350.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "diragukan": {
+      "v": 220000000,
+      "p": 1,
+      "q": "220.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "macet": {
+      "v": 180000000,
+      "p": 1,
+      "q": "180.000.000",
+      "c": 0.9,
+      "ok": true
+     },
+     "total": {
+      "v": 18600000000,
+      "p": 1,
+      "q": "18.600.000.000",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   },
+   "rat_report": {
+    "file": "14_laporan_rat_2025.pdf",
+    "scan": false,
+    "pages": 1,
+    "fields": {
+     "book_year": {
+      "v": 2025,
+      "p": 1,
+      "q": "2025",
+      "c": 0.9,
+      "ok": true
+     },
+     "rat_date": {
+      "v": "2026-03-21",
+      "p": 1,
+      "q": "21-03-2026",
+      "c": 0.9,
+      "ok": true
+     },
+     "attendance": {
+      "v": "1.612 dari 2.340 anggota",
+      "p": 1,
+      "q": "1.612 dari 2.340 anggota",
+      "c": 0.9,
+      "ok": true
+     }
+    }
+   }
+  },
+  "hidden_text": {},
+  "meta": {
+   "extractor": "offline (truth file, no model)",
+   "model": null,
+   "calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "seconds": 0.4
+  }
+ },
+ "flags": [],
+ "passed": [
+  {
+   "check": "DOC_PRESENT",
+   "what": "Company profile Koperasi"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Brosur produk Koperasi"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Akta pendirian Koperasi beserta pengesahan"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Akta perubahan Koperasi beserta pengesahan"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "AD/ART Koperasi beserta pengesahan"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Susunan pengurus dan struktur organisasi"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "CV Pengawas, Pengurus, Direksi, Manajer"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "KTP Pengawas, Pengurus, Direksi, Manajer"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "NPWP Koperasi"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "NIB Koperasi"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "SKDU Koperasi"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "SOP penghimpunan dana"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "SOP penyaluran kredit"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Laporan keuangan 2 tahun (neraca dan SHU)"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Kolektibilitas atau aging pinjaman anggota"
+  },
+  {
+   "check": "DOC_PRESENT",
+   "what": "Berita acara RAT tahun buku terakhir"
+  },
+  {
+   "check": "HIDDEN_TEXT",
+   "what": "Tidak ada teks tersembunyi"
+  },
+  {
+   "check": "NIB_FORMAT",
+   "what": "NIB 13 digit"
+  },
+  {
+   "check": "NPWP_FORMAT",
+   "what": "NPWP 16 digit"
+  },
+  {
+   "check": "SKDU_VALID",
+   "what": "SKDU masih berlaku"
+  },
+  {
+   "check": "ENTITY_NAME_MATCH",
+   "what": "Nama badan usaha sama di semua dokumen"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "RATNA KUSUMAWARDANI"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "DEWI ANGGRAINI"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "SITI NURHALIZA"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "LESTARI HANDAYANI"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "WULAN PERMATASARI"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "AGUS SETIAWAN"
+  },
+  {
+   "check": "NIK_MATCHES_KTP",
+   "what": "YULIANA PRATIWI"
+  },
+  {
+   "check": "PERSON_HAS_KTP",
+   "what": "RATNA KUSUMAWARDANI"
+  },
+  {
+   "check": "PERSON_HAS_KTP",
+   "what": "DEWI ANGGRAINI"
+  },
+  {
+   "check": "PERSON_HAS_KTP",
+   "what": "SITI NURHALIZA"
+  },
+  {
+   "check": "PERSON_HAS_KTP",
+   "what": "LESTARI HANDAYANI"
+  },
+  {
+   "check": "PERSON_HAS_KTP",
+   "what": "WULAN PERMATASARI"
+  },
+  {
+   "check": "PERSON_HAS_KTP",
+   "what": "AGUS SETIAWAN"
+  },
+  {
+   "check": "BOARD_MATCHES_AKTA",
+   "what": "Susunan pengurus sama dengan akta"
+  },
+  {
+   "check": "HISTORY_LINK",
+   "what": "Tidak ada keterkaitan dengan pengajuan bermasalah"
+  },
+  {
+   "check": "AGING_MATCHES_FS",
+   "what": "Total aging cocok dengan pinjaman anggota di neraca"
+  },
+  {
+   "check": "NPL_LEVEL",
+   "what": "NPL 4,0% (di bawah batas asumsi 5%)"
+  },
+  {
+   "check": "RAT_ON_TIME",
+   "what": "RAT tahun buku 2025 diadakan 2026-03-21"
+  },
+  {
+   "check": "ADART_APPROVED",
+   "what": "AD/ART memiliki halaman pengesahan"
+  },
+  {
+   "check": "BALANCE_SHEET",
+   "what": "financials_koperasi"
+  }
+ ],
+ "confirm": [],
+ "severity_counts": {},
+ "verdict": {
+  "code": "clear",
+  "label": "Data jelas: siap analisis kredit",
+  "note": "Dokumen lengkap dan konsisten menurut pemeriksaan ini. Verifikasi eksternal (registri, SLIK, FDC, konfirmasi pembeli) tetap wajib sebelum komite. Keputusan kredit ada pada analis.",
+  "reasons": []
+ },
+ "next_action": "Data jelas: siap analisis kredit",
+ "next_action_note": "Dokumen lengkap dan konsisten menurut pemeriksaan ini. Verifikasi eksternal (registri, SLIK, FDC, konfirmasi pembeli) tetap wajib sebelum komite. Keputusan kredit ada pada analis.",
+ "limit": {
+  "status": "ok",
+  "low": 845000000,
+  "high": 1352000000,
+  "binding_low": "Porsi pinjaman lancar",
+  "binding_high": "Porsi pinjaman lancar",
+  "caps": [
+   {
+    "name": "Kemampuan bayar dari SHU",
+    "strict": 1156000000,
+    "standard": 1388000000,
+    "how": "SHU terendah dari 2 tahun dibagi DSCR 1,5 sampai 1,25, untuk tenor pengajuan dan bunga flat 18% per tahun"
+   },
+   {
+    "name": "Porsi pinjaman lancar",
+    "strict": 845000000,
+    "standard": 1352000000,
+    "how": "5% sampai 8% pinjaman anggota berstatus lancar"
+   },
+   {
+    "name": "Maksimum produk",
+    "strict": 2000000000,
+    "standard": 2000000000,
+    "how": "batas produk di RIPLAY"
+   }
+  ],
+  "requested": 1500000000,
+  "assumptions": {
+   "dscr": [
+    1.5,
+    1.25
+   ],
+   "loan_book_share": [
+    0.05,
+    0.08
+   ],
+   "rate_flat": 0.18,
+   "product_max": 2000000000
+  },
+  "position": "di atas batas atas",
+  "note": "Rentang konservatif dihitung oleh kode dari angka laporan keuangan yang terverifikasi. Parameter adalah asumsi prototype. Batas bawah memakai parameter ketat, batas atas parameter standar. Analis menetapkan limit akhir."
+ },
+ "memo": {
+  "facts": {
+   "applicant": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama",
+   "product": "Pendanaan Koperasi",
+   "requested": 1500000000,
+   "tenor_months": 24,
+   "severity_counts": {},
+   "findings": [],
+   "checks_passed": 41,
+   "verdict": "Data jelas: siap analisis kredit",
+   "limit": {
+    "status": "ok",
+    "low": 845000000,
+    "high": 1352000000,
+    "position": "di atas batas atas",
+    "hold": null,
+    "reason": null
+   }
+  },
+  "summary": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama mengajukan Pendanaan Koperasi sebesar Rp 1.500.000.000. Rekomendasi copilot: Data jelas: siap analisis kredit. Rentang plafon konservatif Rp 845.000.000 sampai Rp 1.352.000.000; pengajuan di atas batas atas.",
+  "summary_source": "template (offline)",
+  "partner_message": null
+ }
+}

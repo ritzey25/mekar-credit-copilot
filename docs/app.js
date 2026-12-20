@@ -134,7 +134,7 @@ function recBox(run) {
   const v = run.verdict || { code: "unclear", label: run.next_action, note: run.next_action_note, reasons: [] };
   const shown = v.reasons.slice(0, 5);
   return h("section", { class: `action rec-${v.code}`, "aria-label": "Rekomendasi copilot" },
-    h("p", { class: "small muted" }, "Rekomendasi copilot atas data (bukan keputusan kredit)"),
+    h("p", { class: "lbl" }, "Rekomendasi copilot atas data, bukan keputusan kredit"),
     h("strong", {}, v.label), h("span", { class: "small" }, v.note),
     shown.length ? h("ul", { class: "small" }, shown.map((r) => h("li", {}, r)),
       v.reasons.length > shown.length ? h("li", { class: "muted" }, `dan ${v.reasons.length - shown.length} lainnya di tab Temuan`) : null) : null);
@@ -150,12 +150,12 @@ function runControls(id, run, live) {
     catch (e) { status.textContent = e.message; btn.disabled = false; btn.textContent = "Coba lagi"; }
   });
   const why = STATIC ? "Butuh server dengan API key (lihat README)." : (!live || !live.enabled ? "Server ini tidak memiliki API key." : `Sisa kuota hari ini: ${live.daily_cap - live.used_today}.`);
-  return h("div", { class: "stack", style: "min-width:240px" },
+  return h("div", { class: "side" },
     h("dl", { class: "kv" },
       h("dt", {}, "Hasil"), h("dd", {}, modeLabel(run)),
       h("dt", {}, "Waktu"), h("dd", {}, run ? fmtDate(run.run_at) : "n/a"),
-      h("dt", {}, "Durasi"), h("dd", { class: "num" }, run ? `${run.cost.seconds.toLocaleString("id-ID")} detik` : "n/a"),
-      h("dt", {}, "Panggilan AI"), h("dd", { class: "num" }, run ? `${run.cost.calls} (token ${run.cost.input_tokens.toLocaleString("id-ID")} masuk, ${run.cost.output_tokens.toLocaleString("id-ID")} keluar)` : "n/a")),
+      h("dt", {}, "Durasi"), h("dd", { class: "tnum" }, run ? `${run.cost.seconds.toLocaleString("id-ID")} detik` : "n/a"),
+      h("dt", {}, "Panggilan AI"), h("dd", { class: "tnum" }, run ? `${run.cost.calls} (token ${run.cost.input_tokens.toLocaleString("id-ID")} masuk, ${run.cost.output_tokens.toLocaleString("id-ID")} keluar)` : "n/a")),
     btn, h("p", { class: "small muted" }, why), status);
 }
 
@@ -177,17 +177,16 @@ function overviewView(id, run, m, slotList) {
     const chip = file ? (s && s.scan ? h("span", { class: "chip sev-Info" }, "Ada, hasil scan") : h("span", { class: "chip sev-Pass" }, "Ada"))
       : h("span", { class: `chip ${req ? "sev-High" : "sev-Medium"}` }, req ? "Tidak ada (wajib)" : "Tidak ada (opsional)");
     const link = file && fileUrl(id, file) ? h("a", { href: fileUrl(id, file), target: "_blank", rel: "noopener" }, file) : (file || "");
-    return h("li", {}, h("div", {}, label, extra ? h("span", { class: "chip neutral", style: "margin-left:6px" }, "Tambahan, di luar RIPLAY") : null,
+    return h("li", {}, h("div", {}, label, extra ? h("span", { class: "extra" }, " · tambahan, di luar RIPLAY") : null,
       h("div", { class: "file" }, link)), chip);
   });
   return h("div", { class: "grid-2" },
     h("section", { class: "panel stack", "aria-labelledby": "s1" },
       h("h2", { id: "s1" }, "Lima langkah"),
-      h("ol", { class: "steps" }, steps.map(([t, d, who], i) => h("li", {}, h("b", {}, `${i + 1}. ${t}`), h("span", {}, d), h("div", { class: "who" }, h("span", { class: "chip neutral" }, who))))),
+      h("ol", { class: "steps" }, steps.map(([t, d, who], i) => h("li", {}, h("b", {}, `${i + 1}. ${t}`), h("span", {}, d), h("div", { class: "who" }, who)))),
       h("div", {}, h("h3", {}, "Cek produksi (dirancang, belum dipanggil di prototype)"),
         h("p", { class: "small muted", style: "margin-top:4px" }, "Berjalan hanya jika tidak ada Blocker (cost gate), supaya Mekar tidak membayar cek biro untuk paket yang gagal di dokumen."),
-        h("div", { class: "locked" }, ["AHU Online", "ODS Kemenkop", "OSS", "Satgas PASTI", "DTTOT", "e-Faktur QR", "SLIK OJK", "Fintech Data Center", "e-KYC Dukcapil", "PEFINDO / CLIK", "Konfirmasi pembeli"]
-          .map((t) => h("span", { class: "chip neutral" }, t)))),
+        h("p", { class: "locked" }, "AHU Online, ODS Kemenkop, OSS, Satgas PASTI, DTTOT, e-Faktur QR, SLIK OJK, Fintech Data Center, e-KYC Dukcapil, PEFINDO atau CLIK, konfirmasi pembeli.")),
       run.confirm.length ? h("div", { class: "notice warn" }, h("strong", {}, `${run.confirm.length} nilai perlu dikonfirmasi analis. `),
         "Kutipan nilai ini tidak ditemukan di halamannya, jadi nilai tidak dipakai dalam pemeriksaan.") : null),
     h("section", { class: "panel", "aria-labelledby": "s2" },
@@ -296,13 +295,13 @@ function memoView(id, run, m) {
   });
   const limit = L.status === "ok"
     ? h("div", { class: "stack" },
-      h("p", { class: "band num" }, `${money(L.low)} sampai ${money(L.high)}`),
+      h("p", { class: "band tnum" }, `${money(L.low)} sampai ${money(L.high)}`),
       h("p", { class: "small" }, `Pengajuan ${money(L.requested)} ${L.position}.`),
       L.hold ? h("div", { class: "notice err" }, L.hold) : null,
       h("div", { class: "table-wrap" }, h("table", {},
         h("thead", {}, h("tr", {}, h("th", {}, "Batas"), h("th", { class: "num" }, "Ketat"), h("th", { class: "num" }, "Standar"))),
         h("tbody", {}, L.caps.map((c) => h("tr", {},
-          h("td", {}, c.name, c.name === L.binding_low || c.name === L.binding_high ? h("span", { class: "chip neutral", style: "margin-left:6px" }, "pembatas") : null,
+          h("td", {}, c.name, c.name === L.binding_low || c.name === L.binding_high ? h("span", { class: "extra" }, " · pembatas") : null,
             h("div", { class: "small muted" }, c.how)),
           h("td", { class: "num" }, money(c.strict)), h("td", { class: "num" }, money(c.standard))))))),
       h("p", { class: "small muted" }, L.note))
@@ -313,7 +312,7 @@ function memoView(id, run, m) {
     h("div", { class: "grid-2" },
       h("section", { class: "panel" }, h("h2", {}, "Fakta pengajuan"), h("dl", { class: "kv", style: "margin-top:10px" },
         h("dt", {}, "Pemohon"), h("dd", {}, app.applicant), h("dt", {}, "Produk"), h("dd", {}, app.product),
-        h("dt", {}, "Jumlah"), h("dd", { class: "num" }, money(app.requested_amount)), h("dt", {}, "Tenor"), h("dd", {}, `${app.tenor_months} bulan`),
+        h("dt", {}, "Jumlah"), h("dd", { class: "tnum" }, money(app.requested_amount)), h("dt", {}, "Tenor"), h("dd", {}, `${app.tenor_months} bulan`),
         h("dt", {}, "Rencana cair"), h("dd", {}, app.planned_disbursement), h("dt", {}, "Tujuan"), h("dd", {}, app.purpose))),
       h("section", { class: "panel" }, h("h2", {}, "Rentang plafon konservatif"), limit)),
     h("section", { class: "panel" }, h("h2", {}, "Temuan per tingkat"),
@@ -355,11 +354,11 @@ async function viewBuilder() {
       location.hash = `#/pack/${r.pack_id}/flags`;
     } catch (e) { status.textContent = e.message; go.disabled = false; }
   });
-  main.replaceChildren(
+  main.replaceChildren(...[
     h("div", { class: "page-head" }, h("div", {}, h("h1", {}, "Buat paket uji"),
       h("p", { class: "muted" }, "Pilih kesalahan yang ditanam. Sistem membuat paket dokumen dummy baru, lalu memeriksanya. Hasil pertama memakai pembacaan offline; buka paketnya lalu jalankan ulang dengan AI untuk menguji pembacaan dokumen."))),
     STATIC ? staticNotice() : null,
-    h("section", { class: "panel stack" }, seg, box, h("div", { class: "row" }, go, status)));
+    h("section", { class: "panel stack" }, seg, box, h("div", { class: "row" }, go, status))].filter(Boolean));
 }
 
 /* ---------------- scorecard */
@@ -381,7 +380,7 @@ async function viewScorecard() {
         h("td", { class: "num" }, String(r.false_flags.length)),
         h("td", { class: "num" }, pct(r.extraction_accuracy)),
         h("td", { class: "num" }, String(r.confirm)),
-        h("td", { class: "num" }, `${r.seconds} dtk`),
+        h("td", { class: "num" }, `${r.seconds.toLocaleString("id-ID")} dtk`),
         h("td", { class: "num" }, `${r.input_tokens.toLocaleString("id-ID")} / ${r.output_tokens.toLocaleString("id-ID")}`)));
     }
   }
