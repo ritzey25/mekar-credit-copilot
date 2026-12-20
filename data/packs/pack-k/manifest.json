@@ -33,56 +33,56 @@
    "check": "BOARD_MATCHES_AKTA",
    "target": "ketua",
    "severity": "High",
-   "description": "Chair in the latest akta differs from structure, KTP and CV"
+   "description": "Ketua di akta terbaru berbeda dengan susunan pengurus, KTP dan CV"
   },
   {
    "error": "K_NAME_VARIANT",
    "check": "NAME_SPELLING",
    "target": "siti nurhaliza",
    "severity": "Info",
-   "description": "Harmless spelling variant of the treasurer's name in her CV"
+   "description": "Variasi ejaan nama bendahara di CV (tidak berbahaya)"
   },
   {
    "error": "K_ADART_NO_APPROVAL",
    "check": "ADART_APPROVED",
    "target": "adart",
    "severity": "High",
-   "description": "AD/ART approval page missing"
+   "description": "Halaman pengesahan AD/ART tidak ada"
   },
   {
    "error": "K_SOP_LENDING_MISSING",
    "check": "DOC_PRESENT",
    "target": "sop_lending",
    "severity": "High",
-   "description": "SOP for lending missing"
+   "description": "SOP penyaluran kredit tidak ada"
   },
   {
    "error": "K_NIK_DOB_MISMATCH",
    "check": "NIK_MATCHES_KTP",
    "target": "siti nurhaliza",
    "severity": "High",
-   "description": "KTP NIK birth-date digits do not match the printed birth date"
+   "description": "Digit tanggal lahir di NIK tidak sama dengan tanggal lahir di KTP"
   },
   {
    "error": "K_NIB_FORMAT",
    "check": "NIB_FORMAT",
    "target": "nib",
    "severity": "Medium",
-   "description": "NIB has 12 digits instead of 13"
+   "description": "NIB berisi 12 digit, bukan 13"
   },
   {
    "error": "K_HISTORY_LINK",
    "check": "HISTORY_LINK",
    "target": "agus setiawan",
    "severity": "High",
-   "description": "Supervisor's NIK matches a person in an application rejected for fraud"
+   "description": "NIK pengawas sama dengan orang di pengajuan yang ditolak karena fraud"
   },
   {
    "error": "K_AGING_MISMATCH",
    "check": "AGING_MATCHES_FS",
    "target": "loan_aging",
    "severity": "High",
-   "description": "Loan aging total does not match loans in the financial statements"
+   "description": "Total aging pinjaman tidak cocok dengan pinjaman di laporan keuangan"
   }
  ]
 }
