@@ -18,13 +18,13 @@ def load_manifest(pack_id):
 
 def _offline_summary(facts):
     sev = facts["severity_counts"]
-    parts = [f"{facts['applicant']} mengajukan {facts['product']} sebesar Rp {facts['requested']:,}.".replace(",", ".")]
+    parts = [f"{facts['applicant']} requests Rp {facts['requested']:,} ({facts['product']})."]
     if sev:
-        parts.append("Temuan dokumen: " + ", ".join(f"{n} {k}" for k, n in sev.items()) + ".")
-    parts.append("Rekomendasi copilot: " + facts["verdict"] + ".")
+        parts.append("Findings: " + ", ".join(f"{n} {k}" for k, n in sev.items()) + ".")
+    parts.append("Recommendation: " + facts["verdict"] + ".")
     L = facts["limit"]
     if L["status"] == "ok":
-        parts.append(f"Rentang plafon konservatif Rp {L['low']:,} sampai Rp {L['high']:,}; pengajuan {L['position']}.".replace(",", "."))
+        parts.append(f"Limit range Rp {L['low']:,} to Rp {L['high']:,}; request is {L['position']}.")
     return " ".join(parts)
 
 

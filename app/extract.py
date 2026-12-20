@@ -217,8 +217,8 @@ def extract_gemini(pack_dir, manifest, api_key, model):
 def summarize_gemini(api_key, model, memo_facts, meta):
     from google import genai
     client = genai.Client(api_key=api_key)
-    prompt = ("Tulis ringkasan 2 sampai 3 kalimat dalam Bahasa Indonesia untuk analis kredit, hanya dari fakta JSON ini. "
-              "Jangan menambah angka atau kesimpulan baru, jangan menyarankan setuju atau tolak. "
+    prompt = ("Write a 2 to 3 sentence summary in English for a credit analyst, using only the facts in this JSON. "
+              "Add no new numbers or conclusions, and do not suggest approving or declining. "
               'Kembalikan JSON {"summary": "..."}.\n' + json.dumps(memo_facts, ensure_ascii=False))
     return _gemini_call(client, model, [prompt], meta).get("summary", "")
 

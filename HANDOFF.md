@@ -31,7 +31,7 @@ Follow `RUNBOOK.md` steps 3 to 6: install, test, compare the two models, do the 
 4. If the same Gemini call fails twice, stop and report the error message (without the key).
 5. Use no real personal data. Do not add documents with real names, NIK or company data.
 6. Keep the design as it is: the MEKAR logo (Dicky asked for it), the grey prototype bar that says "Bukan layanan resmi MEKAR", and `noindex`. Mekar warns about scams that use its name, so the tool must never look like an official MEKAR service.
-7. UI text stays in Bahasa Indonesia. The documents: Bahasa is the main version, English the extra. Write plainly, without dashes as punctuation, and keep the name, date and links as a plain list under each title.
+7. UI text is in English and written for the end user (credit analyst, verifier, anti-fraud). No explainer or prototype text in the UI; short help goes in `?` tips. Partner-facing data stays as submitted. The documents: Bahasa is the main version, English the extra. Write plainly, without dashes as punctuation, and keep the name, date and links as a plain list under each title.
 8. The note stays 1 page and the strategy document 3 pages. Cut words, never the font size.
 
 ## Where things are

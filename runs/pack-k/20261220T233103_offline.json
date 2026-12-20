@@ -10,7 +10,7 @@
   "planned_disbursement": "2027-01-08",
   "purpose": "Penyaluran pinjaman usaha mikro anggota"
  },
- "run_at": "2026-12-20T18:59:35+00:00",
+ "run_at": "2026-12-20T23:31:03+00:00",
  "mode": "offline",
  "versions": {
   "ruleset": "2026-12-20.1",
@@ -36,7 +36,7 @@
   "calls": 0,
   "input_tokens": 0,
   "output_tokens": 0,
-  "seconds": 5.5
+  "seconds": 0.4
  },
  "extraction": {
   "slots": {
@@ -1032,7 +1032,7 @@
    "calls": 0,
    "input_tokens": 0,
    "output_tokens": 0,
-   "seconds": 5.5
+   "seconds": 0.4
   }
  },
  "flags": [
@@ -1041,8 +1041,8 @@
    "severity": "High",
    "target": "sop_lending",
    "group": "missing:sop_lending",
-   "title": "Dokumen wajib tidak ada: SOP penyaluran kredit",
-   "detail": "RIPLAY mewajibkan dokumen ini. Minta mitra mengirimkan dokumen.",
+   "title": "Missing required document: Lending SOP",
+   "detail": "Required by RIPLAY. Request it from the partner.",
    "evidence": []
   },
   {
@@ -1050,8 +1050,8 @@
    "severity": "High",
    "target": "siti nurhaliza",
    "group": "person:siti nurhaliza",
-   "title": "NIK tidak konsisten: SITI NURHALIZA",
-   "detail": "kode jenis kelamin di NIK tidak sama dengan jenis kelamin tercetak.",
+   "title": "NIK inconsistent: SITI NURHALIZA",
+   "detail": "gender code in NIK differs from printed gender.",
    "evidence": [
     {
      "slot": "ktp",
@@ -1065,14 +1065,14 @@
      "file": "08_ktp_pengurus.pdf",
      "p": 2,
      "q": "KOTA CONTOH, 12-03-1985",
-     "label": "Tanggal lahir"
+     "label": "Birth date"
     },
     {
      "slot": "ktp",
      "file": "08_ktp_pengurus.pdf",
      "p": 2,
      "q": "PEREMPUAN",
-     "label": "Jenis kelamin"
+     "label": "Gender"
     }
    ]
   },
@@ -1081,15 +1081,15 @@
    "severity": "High",
    "target": "ketua",
    "group": "role:ketua",
-   "title": "Ketua di akta berbeda dengan dokumen lain",
-   "detail": "Akta terbaru menyebut SRI MULYANI ASTUTI, sedangkan structure menyebut Ratna Kusumawardani. Minta akta perubahan terbaru atau bukti RAT.",
+   "title": "Ketua in the akta differs from other documents",
+   "detail": "Latest akta names SRI MULYANI ASTUTI; structure names Ratna Kusumawardani. Request the latest amended akta or RAT minutes.",
    "evidence": [
     {
      "slot": "akta_perubahan",
      "file": "04_akta_perubahan.pdf",
      "p": 1,
      "q": "SRI MULYANI ASTUTI",
-     "label": "Akta terbaru"
+     "label": "Latest akta"
     },
     {
      "slot": "structure",
@@ -1105,22 +1105,22 @@
    "severity": "High",
    "target": "agus setiawan",
    "group": "person:agus setiawan",
-   "title": "Terkait pengajuan bermasalah: AGUS SETIAWAN",
-   "detail": "NIK yang sama tercatat sebagai Direktur CV Dummy Maju Terus pada pengajuan APP-2608-0142 (2026-08-19): Ditolak: indikasi dokumen palsu.",
+   "title": "Linked to a rejected application: AGUS SETIAWAN",
+   "detail": "Same NIK listed as Direktur of CV Dummy Maju Terus in application APP-2608-0142 (2026-08-19): Rejected: suspected forged documents.",
    "evidence": [
     {
      "slot": "ktp",
      "file": "08_ktp_pengurus.pdf",
      "p": 3,
      "q": "9971010507770099",
-     "label": "NIK di paket ini"
+     "label": "NIK in this pack"
     },
     {
      "slot": "history",
      "file": null,
      "p": null,
-     "q": "APP-2608-0142 - CV Dummy Maju Terus - Ditolak: indikasi dokumen palsu",
-     "label": "Riwayat Mekar"
+     "q": "APP-2608-0142 - CV Dummy Maju Terus - Rejected: suspected forged documents",
+     "label": "Mekar history"
     }
    ]
   },
@@ -1129,22 +1129,22 @@
    "severity": "High",
    "target": "loan_aging",
    "group": "loan_aging",
-   "title": "Total aging pinjaman tidak cocok dengan laporan keuangan",
-   "detail": "Aging: Rp16.400.000.000; pinjaman anggota di neraca: Rp18.600.000.000; selisih Rp2.200.000.000. Plafon memakai angka yang lebih rendah sampai selisih dijelaskan.",
+   "title": "Loan aging total differs from financial statements",
+   "detail": "Aging: Rp 16,400,000,000; member loans in balance sheet: Rp 18,600,000,000; gap Rp 2,200,000,000. The limit uses the lower figure until the gap is explained.",
    "evidence": [
     {
      "slot": "loan_aging",
      "file": "13_aging_pinjaman.pdf",
      "p": 1,
      "q": "16.400.000.000",
-     "label": "Total aging"
+     "label": "Aging total"
     },
     {
      "slot": "financials_koperasi",
      "file": "12_laporan_keuangan_koperasi.pdf",
      "p": 1,
      "q": "18.600.000.000",
-     "label": "Pinjaman anggota di neraca"
+     "label": "Member loans, balance sheet"
     }
    ]
   },
@@ -1153,14 +1153,14 @@
    "severity": "High",
    "target": "adart",
    "group": "adart",
-   "title": "AD/ART tanpa halaman pengesahan",
-   "detail": "RIPLAY mewajibkan AD/ART beserta pengesahannya. Minta salinan yang memuat halaman pengesahan.",
+   "title": "AD/ART approval page missing",
+   "detail": "RIPLAY requires the AD/ART with its approval. Request a copy with the approval page.",
    "evidence": [
     {
      "slot": "adart",
      "file": "05_ad_art.pdf",
      "p": 1,
-     "q": "(tidak ditemukan halaman pengesahan)",
+     "q": "(no approval page found)",
      "label": "AD/ART"
     }
    ]
@@ -1170,8 +1170,8 @@
    "severity": "Medium",
    "target": "nib",
    "group": "nib",
-   "title": "Format NIB tidak valid (12 digit)",
-   "detail": "NIB seharusnya 13 digit. Minta salinan NIB terbaru dari OSS.",
+   "title": "Invalid NIB format (12 digits)",
+   "detail": "NIB must have 13 digits. Request the latest NIB from OSS.",
    "evidence": [
     {
      "slot": "nib",
@@ -1187,8 +1187,8 @@
    "severity": "Info",
    "target": "siti nurhaliza",
    "group": "person:siti nurhaliza",
-   "title": "Variasi ejaan nama: SITI NURHALIZA",
-   "detail": "cv menulis Siti Nurhalizah. Kemungkinan salah ketik; cukup dicatat.",
+   "title": "Name spelling variant: SITI NURHALIZA",
+   "detail": "cv spells it Siti Nurhalizah. Likely a typo; note only.",
    "evidence": [
     {
      "slot": "akta_perubahan",
@@ -1210,67 +1210,67 @@
  "passed": [
   {
    "check": "DOC_PRESENT",
-   "what": "Company profile Koperasi"
+   "what": "Koperasi profile"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Brosur produk Koperasi"
+   "what": "Product brochure"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Akta pendirian Koperasi beserta pengesahan"
+   "what": "Deed of establishment, with approval"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Akta perubahan Koperasi beserta pengesahan"
+   "what": "Amended deed, with approval"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "AD/ART Koperasi beserta pengesahan"
+   "what": "AD/ART, with approval"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Susunan pengurus dan struktur organisasi"
+   "what": "Board and organization structure"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "CV Pengawas, Pengurus, Direksi, Manajer"
+   "what": "CVs of supervisors, board and manager"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "KTP Pengawas, Pengurus, Direksi, Manajer"
+   "what": "KTPs of supervisors, board and manager"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "NPWP Koperasi"
+   "what": "Koperasi NPWP"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "NIB Koperasi"
+   "what": "Koperasi NIB"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "SKDU Koperasi"
+   "what": "Koperasi SKDU"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "SOP penghimpunan dana"
+   "what": "Funding SOP"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Laporan keuangan 2 tahun (neraca dan SHU)"
+   "what": "Financial statements, 2 years (balance sheet and SHU)"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Kolektibilitas atau aging pinjaman anggota"
+   "what": "Member loan aging"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Berita acara RAT tahun buku terakhir"
+   "what": "RAT minutes, latest book year"
   },
   {
    "check": "HIDDEN_TEXT",
-   "what": "Tidak ada teks tersembunyi"
+   "what": "No hidden text"
   },
   {
    "check": "NPWP_FORMAT",
@@ -1278,11 +1278,11 @@
   },
   {
    "check": "SKDU_VALID",
-   "what": "SKDU masih berlaku"
+   "what": "SKDU valid"
   },
   {
    "check": "ENTITY_NAME_MATCH",
-   "what": "Nama badan usaha sama di semua dokumen"
+   "what": "Entity name matches in all documents"
   },
   {
    "check": "NIK_MATCHES_KTP",
@@ -1330,11 +1330,11 @@
   },
   {
    "check": "NPL_LEVEL",
-   "what": "NPL 4,6% (di bawah batas asumsi 5%)"
+   "what": "NPL 4.6% (below 5%)"
   },
   {
    "check": "RAT_ON_TIME",
-   "what": "RAT tahun buku 2025 diadakan 2026-03-21"
+   "what": "RAT for 2025 held 2026-03-21"
   },
   {
    "check": "BALANCE_SHEET",
@@ -1349,44 +1349,44 @@
  },
  "verdict": {
   "code": "fraud",
-  "label": "Indikasi fraud: eskalasi ke anti-fraud",
-  "note": "Jangan minta dokumen ke mitra dan jangan bayar cek biro dulu. Anti-fraud meninjau temuan di bawah.",
+  "label": "Possible fraud: escalate to anti-fraud",
+  "note": "Hold partner requests and bureau checks until anti-fraud reviews.",
   "reasons": [
-   "NIK tidak konsisten: SITI NURHALIZA",
-   "Terkait pengajuan bermasalah: AGUS SETIAWAN",
-   "Dokumen wajib tidak ada: SOP penyaluran kredit",
-   "Ketua di akta berbeda dengan dokumen lain",
-   "Total aging pinjaman tidak cocok dengan laporan keuangan",
-   "AD/ART tanpa halaman pengesahan",
-   "Format NIB tidak valid (12 digit)"
+   "NIK inconsistent: SITI NURHALIZA",
+   "Linked to a rejected application: AGUS SETIAWAN",
+   "Missing required document: Lending SOP",
+   "Ketua in the akta differs from other documents",
+   "Loan aging total differs from financial statements",
+   "AD/ART approval page missing",
+   "Invalid NIB format (12 digits)"
   ]
  },
- "next_action": "Indikasi fraud: eskalasi ke anti-fraud",
- "next_action_note": "Jangan minta dokumen ke mitra dan jangan bayar cek biro dulu. Anti-fraud meninjau temuan di bawah.",
+ "next_action": "Possible fraud: escalate to anti-fraud",
+ "next_action_note": "Hold partner requests and bureau checks until anti-fraud reviews.",
  "limit": {
   "status": "ok",
   "low": 735000000,
   "high": 1176000000,
-  "binding_low": "Porsi pinjaman lancar",
-  "binding_high": "Porsi pinjaman lancar",
+  "binding_low": "Performing loan share",
+  "binding_high": "Performing loan share",
   "caps": [
    {
-    "name": "Kemampuan bayar dari SHU",
+    "name": "Debt service from SHU",
     "strict": 1156000000,
     "standard": 1388000000,
-    "how": "SHU terendah dari 2 tahun dibagi DSCR 1,5 sampai 1,25, untuk tenor pengajuan dan bunga flat 18% per tahun"
+    "how": "Lower SHU of 2 years / DSCR 1.5 to 1.25, at 18% flat for the requested tenor"
    },
    {
-    "name": "Porsi pinjaman lancar",
+    "name": "Performing loan share",
     "strict": 735000000,
     "standard": 1176000000,
-    "how": "5% sampai 8% pinjaman anggota berstatus lancar"
+    "how": "5% to 8% of performing member loans"
    },
    {
-    "name": "Maksimum produk",
+    "name": "Product max",
     "strict": 2000000000,
     "standard": 2000000000,
-    "how": "batas produk di RIPLAY"
+    "how": "RIPLAY product limit"
    }
   ],
   "requested": 1500000000,
@@ -1402,9 +1402,9 @@
    "rate_flat": 0.18,
    "product_max": 2000000000
   },
-  "position": "di atas batas atas",
-  "note": "Rentang konservatif dihitung oleh kode dari angka laporan keuangan yang terverifikasi. Parameter adalah asumsi prototype. Batas bawah memakai parameter ketat, batas atas parameter standar. Analis menetapkan limit akhir.",
-  "hold": "Rentang ini tidak berlaku sampai anti-fraud menyelesaikan temuan."
+  "position": "above the range",
+  "note": "Low end uses strict parameters, high end standard parameters. Parameters to be set by Credit policy.",
+  "hold": "On hold until anti-fraud closes the findings."
  },
  "memo": {
   "facts": {
@@ -1418,28 +1418,28 @@
     "Info": 1
    },
    "findings": [
-    "Dokumen wajib tidak ada: SOP penyaluran kredit",
-    "NIK tidak konsisten: SITI NURHALIZA",
-    "Ketua di akta berbeda dengan dokumen lain",
-    "Terkait pengajuan bermasalah: AGUS SETIAWAN",
-    "Total aging pinjaman tidak cocok dengan laporan keuangan",
-    "AD/ART tanpa halaman pengesahan",
-    "Format NIB tidak valid (12 digit)",
-    "Variasi ejaan nama: SITI NURHALIZA"
+    "Missing required document: Lending SOP",
+    "NIK inconsistent: SITI NURHALIZA",
+    "Ketua in the akta differs from other documents",
+    "Linked to a rejected application: AGUS SETIAWAN",
+    "Loan aging total differs from financial statements",
+    "AD/ART approval page missing",
+    "Invalid NIB format (12 digits)",
+    "Name spelling variant: SITI NURHALIZA"
    ],
    "checks_passed": 33,
-   "verdict": "Indikasi fraud: eskalasi ke anti-fraud",
+   "verdict": "Possible fraud: escalate to anti-fraud",
    "limit": {
     "status": "ok",
     "low": 735000000,
     "high": 1176000000,
-    "position": "di atas batas atas",
-    "hold": "Rentang ini tidak berlaku sampai anti-fraud menyelesaikan temuan.",
+    "position": "above the range",
+    "hold": "On hold until anti-fraud closes the findings.",
     "reason": null
    }
   },
-  "summary": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama mengajukan Pendanaan Koperasi sebesar Rp 1.500.000.000. Temuan dokumen: 6 High, 1 Medium, 1 Info. Rekomendasi copilot: Indikasi fraud: eskalasi ke anti-fraud. Rentang plafon konservatif Rp 735.000.000 sampai Rp 1.176.000.000; pengajuan di atas batas atas.",
+  "summary": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama requests Rp 1,500,000,000 (Pendanaan Koperasi). Findings: 6 High, 1 Medium, 1 Info. Recommendation: Possible fraud: escalate to anti-fraud. Limit range Rp 735,000,000 to Rp 1,176,000,000; request is above the range.",
   "summary_source": "template (offline)",
-  "partner_message": "Yth. Koperasi Simpan Pinjam Srikandi Tumbuh Bersama,\n\nTerima kasih atas pengajuan Pendanaan Koperasi. Untuk melanjutkan proses, mohon lengkapi atau perbaiki dokumen berikut:\n1. Dokumen wajib tidak ada: SOP penyaluran kredit\n2. AD/ART tanpa halaman pengesahan\n3. Format NIB tidak valid (12 digit)\n\nMohon unggah dokumen melalui kanal yang sama. Terima kasih.\nTim Kredit Mekar"
+  "partner_message": "Dear Koperasi Simpan Pinjam Srikandi Tumbuh Bersama,\n\nThank you for your Pendanaan Koperasi application. To continue, please send or correct these documents:\n1. Missing required document: Lending SOP\n2. AD/ART approval page missing\n3. Invalid NIB format (12 digits)\n\nPlease upload them through the same channel.\nMekar Credit Team"
  }
 }

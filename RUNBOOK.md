@@ -98,7 +98,7 @@ The free service sleeps after 15 minutes without traffic and needs about 1 minut
 3. The hidden-text finding: the instruction in the MOU that the AI never saw.
 4. Pack K twin, Memo: the conservative limit range and the request above the range.
 5. Scorecard: live recall and 0 false alarms on the twins.
-6. Buat paket uji on Render or localhost: plant 2 errors, see them caught.
+6. Sandbox on Render or localhost: plant 2 errors, see them caught.
 
 ## 8. Submit (by 13.00 WIB)
 

@@ -12,7 +12,7 @@ The user is a Mekar credit analyst. For every Pendanaan Invoice or Koperasi appl
 
 ## Why AI fits, and where it stops
 
-The documents come in too many formats for fixed rules, so Gemini reads each page into fields and must quote the text it read. Code runs every check and every number, and the analyst decides. The copilot gives a recommendation about the data, not the credit ("Data jelas", "Data belum jelas" or "Indikasi fraud", with reasons), and a conservative limit range that code computes from the financial statements.
+The documents come in too many formats for fixed rules, so Gemini reads each page into fields and must quote the text it read. Code runs every check and every number, and the analyst decides. The copilot gives a recommendation about the data, not the credit ("Data clear", "Needs clarification" or "Possible fraud", with reasons), and a conservative limit range that code computes from the financial statements.
 
 ## Results on tested examples
 
@@ -25,11 +25,11 @@ The dummy packs follow the real document formats and contain errors that I plant
 | Fields read correctly | {{LIVE: extraction accuracy}} | 100% (truth file) |
 | Time and tokens per pack | {{LIVE: seconds}}, {{LIVE: tokens}} | not applicable |
 
-In Pack I, the copilot finds an invoice that Mekar already funded (shown next to the funding record) and a white-text instruction in the MOU that never reaches the AI. The twin packs get "Data jelas" and a limit range: Invoice Rp456 million to Rp680 million, Koperasi Rp845 million to Rp1.352 billion, below the Rp1.5 billion request.
+In Pack I, the copilot finds an invoice that Mekar already funded (shown next to the funding record) and a white-text instruction in the MOU that never reaches the AI. The twin packs get "Data clear" and a limit range: Invoice Rp456 million to Rp680 million, Koperasi Rp845 million to Rp1.352 billion, below the Rp1.5 billion request.
 
 ## Three risks
 
-1. False assurance. Documents forged to agree with each other still pass cross-checks. So "Data jelas" still needs registry, SLIK, FDC and buyer checks, and the analyst must act on every finding.
+1. False assurance. Documents forged to agree with each other still pass cross-checks. So "Data clear" still needs registry, SLIK, FDC and buyer checks, and the analyst must act on every finding.
 2. Misreads and prompt injection. A value counts only if its quote is on that page (OCR for scans). Hidden text is removed and reported, and the AI never computes or decides.
 3. Personal data (UU PDP). KTPs and bank statements leave Indonesia when they go to a model API. Production needs a paid tier with no training on our data, a data processing agreement, an impact assessment and masking in logs. This prototype uses dummy data only.
 

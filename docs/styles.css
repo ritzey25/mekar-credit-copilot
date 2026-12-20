@@ -122,13 +122,6 @@ th.num { text-align: right; }
 .tabs a[aria-current=page] { color: var(--brand-text); border-bottom-color: var(--brand); }
 
 /* five steps as a plain numbered list */
-.steps { list-style: none; margin: 0; padding: 0; display: grid; }
-.steps li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
-.steps li:last-child { border-bottom: 0; }
-.steps b { font-size: .875rem; }
-.steps span { font-size: .8125rem; color: var(--muted); }
-.steps .who { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: .75rem; color: var(--muted); }
-.locked { margin-top: 6px; font-size: .8125rem; color: var(--muted); }
 
 .check-list { list-style: none; margin: 0; padding: 0; }
 .check-list li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .875rem; }
@@ -189,8 +182,8 @@ select:hover, textarea:hover { border-color: var(--faint); }
 @media (max-width: 560px) {
   .queue thead { display: none; }
   .queue tr { display: block; padding: 10px 4px; border-bottom: 1px solid var(--line); }
-  .queue td { display: block; position: relative; padding: 4px 0 4px 104px; border: 0; }
-  .queue td::before { content: attr(data-l); position: absolute; left: 0; top: 6px; width: 96px; color: var(--muted); font-size: .75rem; }
+  .queue td { display: block; position: relative; padding: 4px 0 4px 120px; border: 0; }
+  .queue td::before { content: attr(data-l); position: absolute; left: 0; top: 6px; width: 112px; color: var(--muted); font-size: .75rem; }
   .queue td.num { text-align: left; }
   main { padding: 20px 16px 40px; }
   .top-in { padding: 8px 16px; }
@@ -199,3 +192,11 @@ select:hover, textarea:hover { border-color: var(--faint); }
   .nav a { white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* help tip: a "?" that shows its text on hover and on keyboard focus, so explanations stay out of the layout */
+.tip { display: inline-grid; place-items: center; width: 17px; height: 17px; margin-left: 6px; border: 1px solid var(--line-2); border-radius: 50%;
+  font-size: .6875rem; font-weight: 600; color: var(--muted); cursor: help; position: relative; vertical-align: 1px; }
+.tip:hover::after, .tip:focus::after { content: attr(data-tip); position: absolute; top: calc(100% + 6px); left: -8px; z-index: 20;
+  width: max-content; max-width: min(280px, 70vw); padding: 8px 10px; border-radius: 8px; background: var(--ink); color: #fff;
+  font-size: .75rem; font-weight: 500; line-height: 1.45; text-align: left; white-space: normal; letter-spacing: 0; text-transform: none; }
+.tip.end:hover::after, .tip.end:focus::after { left: auto; right: -8px; }

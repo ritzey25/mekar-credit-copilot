@@ -12,7 +12,7 @@ Penggunanya analis kredit Mekar. Untuk setiap pengajuan Pendanaan Invoice atau K
 
 ## Kenapa AI cocok, dan di mana AI berhenti
 
-Format dokumennya terlalu beragam untuk aturan tetap, jadi Gemini membaca setiap halaman menjadi field dan wajib mengutip teks yang dibacanya. Kode menjalankan semua pemeriksaan dan hitungan, lalu analis memutuskan. Copilot memberi rekomendasi tentang datanya, bukan kreditnya ("Data jelas", "Data belum jelas" atau "Indikasi fraud", beserta alasannya), dan rentang plafon konservatif yang dihitung kode dari laporan keuangan.
+Format dokumennya terlalu beragam untuk aturan tetap, jadi Gemini membaca setiap halaman menjadi field dan wajib mengutip teks yang dibacanya. Kode menjalankan semua pemeriksaan dan hitungan, lalu analis memutuskan. Copilot memberi rekomendasi tentang datanya, bukan kreditnya ("Data clear", "Needs clarification" atau "Possible fraud", beserta alasannya), dan rentang plafon konservatif yang dihitung kode dari laporan keuangan.
 
 ## Hasil pada contoh uji
 
@@ -25,11 +25,11 @@ Paket dummy mengikuti format dokumen asli dan berisi kesalahan yang saya tanam; 
 | Field yang terbaca benar | {{LIVE: extraction accuracy}} | 100% (file kebenaran) |
 | Waktu dan token per paket | {{LIVE: seconds}}, {{LIVE: tokens}} | tidak berlaku |
 
-Di Pack I, copilot menemukan invoice yang sudah pernah didanai Mekar (tampil di samping catatan pendanaannya) dan instruksi teks putih di MOU yang tidak pernah sampai ke AI. Paket twin mendapat "Data jelas" dan rentang plafon: Invoice Rp456 juta sampai Rp680 juta, Koperasi Rp845 juta sampai Rp1,352 miliar (pengajuan Rp1,5 miliar).
+Di Pack I, copilot menemukan invoice yang sudah pernah didanai Mekar (tampil di samping catatan pendanaannya) dan instruksi teks putih di MOU yang tidak pernah sampai ke AI. Paket twin mendapat "Data clear" dan rentang plafon: Invoice Rp456 juta sampai Rp680 juta, Koperasi Rp845 juta sampai Rp1,352 miliar (pengajuan Rp1,5 miliar).
 
 ## Tiga risiko
 
-1. Rasa aman palsu. Dokumen yang dipalsukan supaya saling cocok tetap lolos pemeriksaan silang, jadi "Data jelas" tetap butuh cek registri, SLIK, FDC dan konfirmasi pembeli.
+1. Rasa aman palsu. Dokumen yang dipalsukan supaya saling cocok tetap lolos pemeriksaan silang, jadi "Data clear" tetap butuh cek registri, SLIK, FDC dan konfirmasi pembeli.
 2. Salah baca dan prompt injection. Nilai baru dipakai kalau kutipannya ada di halaman itu (OCR untuk scan); teks tersembunyi dibuang dan dilaporkan; AI tidak menghitung atau memutuskan.
 3. Data pribadi (UU PDP). KTP dan rekening koran keluar dari Indonesia saat dikirim ke API model. Produksi butuh tier berbayar tanpa training, perjanjian pemrosesan data, DPIA dan masking.
 

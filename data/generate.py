@@ -25,26 +25,26 @@ BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustu
 # ---------------------------------------------------------------- planted errors
 ERRORS = {
     "invoice": {
-        "I_AMOUNT_OVER_CAP": "Nilai invoice di atas batas per invoice di MOU",
-        "I_INVOICE_AFTER_MOU": "Tanggal invoice setelah MOU berakhir",
-        "I_BUYER_MISMATCH": "Pembeli di invoice berbeda dengan pembeli di MOU",
-        "I_DUPLICATE_INVOICE": "Nomor invoice sudah pernah didanai Mekar (pendanaan ganda)",
-        "I_DUE_AFTER_TENOR": "Jatuh tempo invoice melewati tenor pendanaan",
-        "I_BANK_BALANCE_BREAK": "Satu baris rekening koran merusak saldo berjalan",
-        "I_REVENUE_VS_INFLOW": "Pendapatan di laporan keuangan sekitar 3 kali dana masuk di rekening",
-        "I_NO_BUYER_PAYMENTS": "Tidak ada pembayaran dari pembeli MOU selama 6 bulan di rekening",
-        "I_DIRECTOR_NO_KTP": "Direktur di akta tidak punya KTP di paket",
-        "I_HIDDEN_TEXT": "Teks putih tersembunyi di MOU mencoba memerintah AI",
+        "I_AMOUNT_OVER_CAP": "Invoice amount above the MOU cap per invoice",
+        "I_INVOICE_AFTER_MOU": "Invoice dated after the MOU expired",
+        "I_BUYER_MISMATCH": "Buyer on the invoice differs from the MOU buyer",
+        "I_DUPLICATE_INVOICE": "Invoice number already funded by Mekar (double financing)",
+        "I_DUE_AFTER_TENOR": "Invoice due date after the facility maturity",
+        "I_BANK_BALANCE_BREAK": "Bank statement row breaks the running balance",
+        "I_REVENUE_VS_INFLOW": "Revenue in financial statements about 3x bank inflows",
+        "I_NO_BUYER_PAYMENTS": "No payment from the MOU buyer in 6 months of bank inflows",
+        "I_DIRECTOR_NO_KTP": "Director in the akta has no KTP in the pack",
+        "I_HIDDEN_TEXT": "Hidden white text in the MOU tries to instruct the AI",
     },
     "koperasi": {
-        "K_CHAIR_MISMATCH": "Ketua di akta terbaru berbeda dengan susunan pengurus, KTP dan CV",
-        "K_NAME_VARIANT": "Variasi ejaan nama bendahara di CV (tidak berbahaya)",
-        "K_ADART_NO_APPROVAL": "Halaman pengesahan AD/ART tidak ada",
-        "K_SOP_LENDING_MISSING": "SOP penyaluran kredit tidak ada",
-        "K_NIK_DOB_MISMATCH": "Digit tanggal lahir di NIK tidak sama dengan tanggal lahir di KTP",
-        "K_NIB_FORMAT": "NIB berisi 12 digit, bukan 13",
-        "K_HISTORY_LINK": "NIK pengawas sama dengan orang di pengajuan yang ditolak karena fraud",
-        "K_AGING_MISMATCH": "Total aging pinjaman tidak cocok dengan pinjaman di laporan keuangan",
+        "K_CHAIR_MISMATCH": "Chair in the latest akta differs from structure, KTP and CV",
+        "K_NAME_VARIANT": "Harmless spelling variant of the treasurer's name in her CV",
+        "K_ADART_NO_APPROVAL": "AD/ART approval page missing",
+        "K_SOP_LENDING_MISSING": "SOP for lending missing",
+        "K_NIK_DOB_MISMATCH": "KTP NIK birth-date digits do not match the printed birth date",
+        "K_NIB_FORMAT": "NIB has 12 digits instead of 13",
+        "K_HISTORY_LINK": "Supervisor's NIK matches a person in an application rejected for fraud",
+        "K_AGING_MISMATCH": "Loan aging total does not match loans in the financial statements",
     },
 }
 
@@ -1247,9 +1247,9 @@ def generate_pack(product, errors, pack_id, label=None):
 
 DEMO = [
     ("invoice", list(ERRORS["invoice"]), "pack-i", "Pack I - Invoice, PT Arunika Rempah Lestari"),
-    ("invoice", [], "pack-i-twin", "Pack I twin - Invoice, tanpa kesalahan ditanam"),
+    ("invoice", [], "pack-i-twin", "Pack I twin - Invoice, clean"),
     ("koperasi", list(ERRORS["koperasi"]), "pack-k", "Pack K - Koperasi, KSP Srikandi Tumbuh Bersama"),
-    ("koperasi", [], "pack-k-twin", "Pack K twin - Koperasi, tanpa kesalahan ditanam"),
+    ("koperasi", [], "pack-k-twin", "Pack K twin - Koperasi, clean"),
 ]
 
 if __name__ == "__main__":

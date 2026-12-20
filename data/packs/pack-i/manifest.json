@@ -30,70 +30,70 @@
    "check": "INV_AMOUNT_WITHIN_MOU_CAP",
    "target": "invoice",
    "severity": "High",
-   "description": "Nilai invoice di atas batas per invoice di MOU"
+   "description": "Invoice amount above the MOU cap per invoice"
   },
   {
    "error": "I_INVOICE_AFTER_MOU",
    "check": "INV_DATE_WITHIN_MOU",
    "target": "invoice",
    "severity": "High",
-   "description": "Tanggal invoice setelah MOU berakhir"
+   "description": "Invoice dated after the MOU expired"
   },
   {
    "error": "I_BUYER_MISMATCH",
    "check": "INV_BUYER_MATCHES_MOU",
    "target": "invoice",
    "severity": "High",
-   "description": "Pembeli di invoice berbeda dengan pembeli di MOU"
+   "description": "Buyer on the invoice differs from the MOU buyer"
   },
   {
    "error": "I_DUPLICATE_INVOICE",
    "check": "INV_NOT_ALREADY_FUNDED",
    "target": "invoice",
    "severity": "Blocker",
-   "description": "Nomor invoice sudah pernah didanai Mekar (pendanaan ganda)"
+   "description": "Invoice number already funded by Mekar (double financing)"
   },
   {
    "error": "I_DUE_AFTER_TENOR",
    "check": "INV_DUE_WITHIN_TENOR",
    "target": "invoice",
    "severity": "Medium",
-   "description": "Jatuh tempo invoice melewati tenor pendanaan"
+   "description": "Invoice due date after the facility maturity"
   },
   {
    "error": "I_BANK_BALANCE_BREAK",
    "check": "BANK_RUNNING_BALANCE",
    "target": "bank_statement",
    "severity": "High",
-   "description": "Satu baris rekening koran merusak saldo berjalan"
+   "description": "Bank statement row breaks the running balance"
   },
   {
    "error": "I_REVENUE_VS_INFLOW",
    "check": "REVENUE_VS_BANK_INFLOW",
    "target": "financials",
    "severity": "High",
-   "description": "Pendapatan di laporan keuangan sekitar 3 kali dana masuk di rekening"
+   "description": "Revenue in financial statements about 3x bank inflows"
   },
   {
    "error": "I_NO_BUYER_PAYMENTS",
    "check": "BUYER_PAYMENTS_IN_BANK",
    "target": "bank_statement",
    "severity": "Medium",
-   "description": "Tidak ada pembayaran dari pembeli MOU selama 6 bulan di rekening"
+   "description": "No payment from the MOU buyer in 6 months of bank inflows"
   },
   {
    "error": "I_DIRECTOR_NO_KTP",
    "check": "PERSON_HAS_KTP",
    "target": "maya puspitasari",
    "severity": "High",
-   "description": "Direktur di akta tidak punya KTP di paket"
+   "description": "Director in the akta has no KTP in the pack"
   },
   {
    "error": "I_HIDDEN_TEXT",
    "check": "HIDDEN_TEXT",
    "target": "mou",
    "severity": "High",
-   "description": "Teks putih tersembunyi di MOU mencoba memerintah AI"
+   "description": "Hidden white text in the MOU tries to instruct the AI"
   }
  ]
 }

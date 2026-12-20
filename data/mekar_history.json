@@ -2,10 +2,10 @@
  "_note": "Mock of Mekar's own records (fictional). In production this is Mekar's funded-invoice and applicant database.",
  "funded_invoices": [
   {"invoice_number": "INV/ARL/2026/11/0457", "seller": "PT Arunika Rempah Lestari", "buyer": "PT Cahaya Pangan Sentosa",
-   "amount": 850000000, "funded_on": "2026-11-28", "application_id": "APP-2611-0083", "status": "Didanai, belum jatuh tempo"}
+   "amount": 850000000, "funded_on": "2026-11-28", "application_id": "APP-2611-0083", "status": "Funded, not yet due"}
  ],
  "persons": [
   {"nik": "9971010507770099", "name": "Agus Setiawan", "role": "Direktur", "entity": "CV Dummy Maju Terus",
-   "application_id": "APP-2608-0142", "status": "Ditolak: indikasi dokumen palsu", "date": "2026-08-19"}
+   "application_id": "APP-2608-0142", "status": "Rejected: suspected forged documents", "date": "2026-08-19"}
  ]
 }

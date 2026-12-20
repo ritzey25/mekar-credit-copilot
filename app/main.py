@@ -30,7 +30,7 @@ SAFE = re.compile(r"^[a-z0-9-]+$")
 
 def _pack_dir(pack_id):
     if not SAFE.match(pack_id) or not os.path.isdir(os.path.join(PACKS, pack_id)):
-        raise HTTPException(404, "Paket tidak ditemukan")
+        raise HTTPException(404, "Pack not found")
     return os.path.join(PACKS, pack_id)
 
 
@@ -95,11 +95,11 @@ def _live_status():
 def _take_live_slot(ip):
     st = _live_status()
     if not st["enabled"]:
-        raise HTTPException(403, "Mode live tidak aktif di server ini (tidak ada API key). Hasil tersimpan tetap bisa dilihat.")
+        raise HTTPException(403, "Live AI is not configured on this server.")
     if _usage["total"] >= CAP:
-        raise HTTPException(429, f"Batas harian {CAP} run live tercapai. Silakan lihat hasil tersimpan atau video demo.")
+        raise HTTPException(429, f"Daily limit of {CAP} AI runs reached. Try again tomorrow.")
     if _usage["ip"].get(ip, 0) >= PER:
-        raise HTTPException(429, f"Batas {PER} run live per pengunjung per hari tercapai.")
+        raise HTTPException(429, f"Limit of {PER} AI runs per user per day reached.")
     _usage["total"] += 1
     _usage["ip"][ip] = _usage["ip"].get(ip, 0) + 1
 
@@ -113,7 +113,7 @@ def run(pack_id: str, request: Request):
     try:
         return run_pack(pack_id, "gemini", os.environ["GEMINI_API_KEY"], MODEL)
     except Exception as e:
-        raise HTTPException(502, f"Run live gagal: {type(e).__name__}: {str(e)[:200]}")
+        raise HTTPException(502, f"AI run failed: {type(e).__name__}: {str(e)[:200]}")
 
 
 @app.get("/api/errors")
@@ -129,12 +129,12 @@ class GenReq(BaseModel):
 @app.post("/api/generate")
 def generate(req: GenReq):
     if req.product not in ERRORS or not set(req.errors) <= set(ERRORS[req.product]):
-        raise HTTPException(400, "Produk atau kesalahan tidak dikenal")
+        raise HTTPException(400, "Unknown product or error")
     custom = [p for p in os.listdir(PACKS) if p.startswith("custom-")]
     if len(custom) > 30:  # shortcut: simple cap on disk use for a public demo; clean up by hand if reached
-        raise HTTPException(429, "Terlalu banyak paket buatan. Coba lagi nanti.")
+        raise HTTPException(429, "Too many sandbox packs. Try again later.")
     pid = f"custom-{time.strftime('%m%d%H%M%S')}-{uuid.uuid4().hex[:4]}"
-    label = ("Paket uji Invoice" if req.product == "invoice" else "Paket uji Koperasi") + f" ({len(req.errors)} kesalahan ditanam)"
+    label = ("Sandbox Invoice" if req.product == "invoice" else "Sandbox Koperasi") + f" ({len(req.errors)} planted errors)"
     m = generate_pack(req.product, req.errors, pid, label)
     run_pack(pid, "offline")
     return {"pack_id": pid, "manifest": m}
@@ -157,7 +157,7 @@ def review(pack_id: str, req: ReviewReq):
     r = latest_run(pack_id)
     if (req.action not in ("accept", "override") or req.reason not in REASONS
             or not r or not 0 <= req.flag_index < len(r["flags"])):
-        raise HTTPException(400, "Keputusan tidak valid")
+        raise HTTPException(400, "Invalid decision")
     os.makedirs(d, exist_ok=True)
     path = os.path.join(d, "review.json")
     data = json.load(open(path)) if os.path.exists(path) else {}

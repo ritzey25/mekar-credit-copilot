@@ -1,6 +1,6 @@
 {
  "pack_id": "pack-k-twin",
- "label": "Pack K twin - Koperasi, tanpa kesalahan ditanam",
+ "label": "Pack K twin - Koperasi, clean",
  "product": "koperasi",
  "application": {
   "applicant": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama",
@@ -10,7 +10,7 @@
   "planned_disbursement": "2027-01-08",
   "purpose": "Penyaluran pinjaman usaha mikro anggota"
  },
- "run_at": "2026-12-20T19:05:36+00:00",
+ "run_at": "2026-12-20T23:31:04+00:00",
  "mode": "offline",
  "versions": {
   "ruleset": "2026-12-20.1",
@@ -1062,71 +1062,71 @@
  "passed": [
   {
    "check": "DOC_PRESENT",
-   "what": "Company profile Koperasi"
+   "what": "Koperasi profile"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Brosur produk Koperasi"
+   "what": "Product brochure"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Akta pendirian Koperasi beserta pengesahan"
+   "what": "Deed of establishment, with approval"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Akta perubahan Koperasi beserta pengesahan"
+   "what": "Amended deed, with approval"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "AD/ART Koperasi beserta pengesahan"
+   "what": "AD/ART, with approval"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Susunan pengurus dan struktur organisasi"
+   "what": "Board and organization structure"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "CV Pengawas, Pengurus, Direksi, Manajer"
+   "what": "CVs of supervisors, board and manager"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "KTP Pengawas, Pengurus, Direksi, Manajer"
+   "what": "KTPs of supervisors, board and manager"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "NPWP Koperasi"
+   "what": "Koperasi NPWP"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "NIB Koperasi"
+   "what": "Koperasi NIB"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "SKDU Koperasi"
+   "what": "Koperasi SKDU"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "SOP penghimpunan dana"
+   "what": "Funding SOP"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "SOP penyaluran kredit"
+   "what": "Lending SOP"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Laporan keuangan 2 tahun (neraca dan SHU)"
+   "what": "Financial statements, 2 years (balance sheet and SHU)"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Kolektibilitas atau aging pinjaman anggota"
+   "what": "Member loan aging"
   },
   {
    "check": "DOC_PRESENT",
-   "what": "Berita acara RAT tahun buku terakhir"
+   "what": "RAT minutes, latest book year"
   },
   {
    "check": "HIDDEN_TEXT",
-   "what": "Tidak ada teks tersembunyi"
+   "what": "No hidden text"
   },
   {
    "check": "NIB_FORMAT",
@@ -1138,11 +1138,11 @@
   },
   {
    "check": "SKDU_VALID",
-   "what": "SKDU masih berlaku"
+   "what": "SKDU valid"
   },
   {
    "check": "ENTITY_NAME_MATCH",
-   "what": "Nama badan usaha sama di semua dokumen"
+   "what": "Entity name matches in all documents"
   },
   {
    "check": "NIK_MATCHES_KTP",
@@ -1198,27 +1198,27 @@
   },
   {
    "check": "BOARD_MATCHES_AKTA",
-   "what": "Susunan pengurus sama dengan akta"
+   "what": "Board matches the akta"
   },
   {
    "check": "HISTORY_LINK",
-   "what": "Tidak ada keterkaitan dengan pengajuan bermasalah"
+   "what": "No link to rejected applications"
   },
   {
    "check": "AGING_MATCHES_FS",
-   "what": "Total aging cocok dengan pinjaman anggota di neraca"
+   "what": "Aging total matches balance sheet"
   },
   {
    "check": "NPL_LEVEL",
-   "what": "NPL 4,0% (di bawah batas asumsi 5%)"
+   "what": "NPL 4.0% (below 5%)"
   },
   {
    "check": "RAT_ON_TIME",
-   "what": "RAT tahun buku 2025 diadakan 2026-03-21"
+   "what": "RAT for 2025 held 2026-03-21"
   },
   {
    "check": "ADART_APPROVED",
-   "what": "AD/ART memiliki halaman pengesahan"
+   "what": "AD/ART has its approval page"
   },
   {
    "check": "BALANCE_SHEET",
@@ -1229,36 +1229,36 @@
  "severity_counts": {},
  "verdict": {
   "code": "clear",
-  "label": "Data jelas: siap analisis kredit",
-  "note": "Dokumen lengkap dan konsisten menurut pemeriksaan ini. Verifikasi eksternal (registri, SLIK, FDC, konfirmasi pembeli) tetap wajib sebelum komite. Keputusan kredit ada pada analis.",
+  "label": "Data clear: ready for credit review",
+  "note": "Documents complete and consistent. Registry, SLIK, FDC and buyer checks are still required before committee.",
   "reasons": []
  },
- "next_action": "Data jelas: siap analisis kredit",
- "next_action_note": "Dokumen lengkap dan konsisten menurut pemeriksaan ini. Verifikasi eksternal (registri, SLIK, FDC, konfirmasi pembeli) tetap wajib sebelum komite. Keputusan kredit ada pada analis.",
+ "next_action": "Data clear: ready for credit review",
+ "next_action_note": "Documents complete and consistent. Registry, SLIK, FDC and buyer checks are still required before committee.",
  "limit": {
   "status": "ok",
   "low": 845000000,
   "high": 1352000000,
-  "binding_low": "Porsi pinjaman lancar",
-  "binding_high": "Porsi pinjaman lancar",
+  "binding_low": "Performing loan share",
+  "binding_high": "Performing loan share",
   "caps": [
    {
-    "name": "Kemampuan bayar dari SHU",
+    "name": "Debt service from SHU",
     "strict": 1156000000,
     "standard": 1388000000,
-    "how": "SHU terendah dari 2 tahun dibagi DSCR 1,5 sampai 1,25, untuk tenor pengajuan dan bunga flat 18% per tahun"
+    "how": "Lower SHU of 2 years / DSCR 1.5 to 1.25, at 18% flat for the requested tenor"
    },
    {
-    "name": "Porsi pinjaman lancar",
+    "name": "Performing loan share",
     "strict": 845000000,
     "standard": 1352000000,
-    "how": "5% sampai 8% pinjaman anggota berstatus lancar"
+    "how": "5% to 8% of performing member loans"
    },
    {
-    "name": "Maksimum produk",
+    "name": "Product max",
     "strict": 2000000000,
     "standard": 2000000000,
-    "how": "batas produk di RIPLAY"
+    "how": "RIPLAY product limit"
    }
   ],
   "requested": 1500000000,
@@ -1274,8 +1274,8 @@
    "rate_flat": 0.18,
    "product_max": 2000000000
   },
-  "position": "di atas batas atas",
-  "note": "Rentang konservatif dihitung oleh kode dari angka laporan keuangan yang terverifikasi. Parameter adalah asumsi prototype. Batas bawah memakai parameter ketat, batas atas parameter standar. Analis menetapkan limit akhir."
+  "position": "above the range",
+  "note": "Low end uses strict parameters, high end standard parameters. Parameters to be set by Credit policy."
  },
  "memo": {
   "facts": {
@@ -1286,17 +1286,17 @@
    "severity_counts": {},
    "findings": [],
    "checks_passed": 41,
-   "verdict": "Data jelas: siap analisis kredit",
+   "verdict": "Data clear: ready for credit review",
    "limit": {
     "status": "ok",
     "low": 845000000,
     "high": 1352000000,
-    "position": "di atas batas atas",
+    "position": "above the range",
     "hold": null,
     "reason": null
    }
   },
-  "summary": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama mengajukan Pendanaan Koperasi sebesar Rp 1.500.000.000. Rekomendasi copilot: Data jelas: siap analisis kredit. Rentang plafon konservatif Rp 845.000.000 sampai Rp 1.352.000.000; pengajuan di atas batas atas.",
+  "summary": "Koperasi Simpan Pinjam Srikandi Tumbuh Bersama requests Rp 1,500,000,000 (Pendanaan Koperasi). Recommendation: Data clear: ready for credit review. Limit range Rp 845,000,000 to Rp 1,352,000,000; request is above the range.",
   "summary_source": "template (offline)",
   "partner_message": null
  }
