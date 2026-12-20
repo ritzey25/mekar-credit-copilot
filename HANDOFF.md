@@ -49,3 +49,14 @@ then publish the static site and help Dicky set up the free Render service (`ren
 | `eval/evaluate.py` | Scorecard against the answer key |
 | `tools/live_runs.py` | Live runs plus the scorecard, reads the key from `.env` |
 | `tests/test_checks.py` | Offline regression test |
+
+## The prompt Dicky pastes into Claude Code
+
+> Read HANDOFF.md and RUNBOOK.md. I already did step 0, unzipped the repo and created .env with my Gemini key.
+> Do RUNBOOK steps 1 to 6 in order: push to GitHub, install, tests, model comparison, final live runs, fill the
+> {{LIVE: ...}} placeholders in submission/NOTE.md and submission/STRATEGY.md, build the PDFs with tools/build_pdf.py
+> (the note stays 1 page and the strategy 3 pages; cut words, never the font size), rebuild docs/ and push.
+> Rules: spend nothing; never print, log or commit .env; do not change checks, planted errors, the answer key or
+> limit parameters; ask me before every git push and before anything goes public; if the same Gemini call fails
+> twice, stop and report. When done, give me a short summary with the numbers, the links, and the Render steps I
+> must do myself.

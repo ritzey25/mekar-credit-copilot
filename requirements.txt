@@ -11,3 +11,4 @@ pillow
 rapidfuzz
 pytesseract
 google-genai
+pypdf

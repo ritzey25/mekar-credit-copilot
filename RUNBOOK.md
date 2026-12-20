@@ -66,8 +66,19 @@ python tools/live_runs.py --runs 2     # with the winner: with step 4 this makes
 python eval/evaluate.py --mode gemini --last 3
 ```
 
-Copy the scorecard lines into the note placeholders: recall per pack, false flags on the twins,
-extraction accuracy, seconds and tokens per run. Check the app shows "Live AI" on each pack.
+Fill every `{{LIVE: ...}}` placeholder in `submission/NOTE.md` and `submission/STRATEGY.md` from the scorecard:
+recall per pack (for example "17 of 18, 3 of 3 runs"), false flags on the twins, extraction accuracy,
+seconds and tokens per pack, the model and runs (for example "gemini-helium, 3 runs per pack"), the cost per pack
+(tokens times USD 1,50 and 7,50 per million input and output tokens) and which model won in step 4. Then:
+
+```bash
+python tools/build_pdf.py     # expect NOTE.pdf 1 page, STRATEGY.pdf 3 pages, no placeholders left
+```
+
+If a document grows past its page limit, cut words. Do not make the font smaller.
+Check the app shows "Live AI" on each pack.
+
+Plan A (live runs impossible): `python tools/build_pdf.py --fill "not run"` and submit `STRATEGY.pdf` as the Option A document.
 
 ## 6. Publish
 
@@ -107,8 +118,8 @@ the stored results in the repo stay.
 
 ## 8. Submit (by 13.00 WIB)
 
-WhatsApp to Sheren: the GitHub link, the Pages link, the Render link, the 1-page note PDF,
-the appendix PDF, and the video link. Say which parts AI tools helped with (see README, "AI tools used").
+WhatsApp to Sheren: the GitHub link, the Pages link, the Render link, `submission/NOTE.pdf`,
+`submission/STRATEGY.pdf` (the appendix), and the video link. Say which parts AI tools helped with (see README, "AI tools used").
 
 ## If something breaks
 
