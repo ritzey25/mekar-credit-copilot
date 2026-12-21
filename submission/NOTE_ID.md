@@ -18,12 +18,12 @@ Format dokumennya terlalu beragam untuk aturan tetap, jadi Gemini membaca setiap
 
 Paket dummy mengikuti format dokumen asli dan berisi kesalahan yang saya tanam; salinan tanpa kesalahan (twin) mengukur alarm palsu.
 
-| Ukuran | AI live ({{LIVE: model and runs}}) | Aturan saja (offline) |
+| Ukuran | AI live (gemini-helium, 1 run per paket) | Aturan saja (offline) |
 |---|---|---|
-| Kesalahan tertanam yang tertangkap | {{LIVE: recall}} | 18 dari 18 |
-| Alarm palsu di 2 paket twin | {{LIVE: false flags}} | 0 |
-| Field yang terbaca benar | {{LIVE: extraction accuracy}} | 100% (file kebenaran) |
-| Waktu dan token per paket | {{LIVE: seconds}}, {{LIVE: tokens}} | tidak berlaku |
+| Kesalahan tertanam yang tertangkap | 18 dari 18, 1 run | 18 dari 18 |
+| Alarm palsu di 2 paket twin | 0 | 0 |
+| Field yang terbaca benar | 99,6% (98,4% sampai 100%) | 100% (file kebenaran) |
+| Waktu dan token per paket | 38 sampai 128 detik, 23.700 sampai 32.200 token | tidak berlaku |
 
 Di Pack I, copilot menemukan invoice yang sudah pernah didanai Mekar (tampil di samping catatan pendanaannya) dan instruksi teks putih di MOU yang tidak pernah sampai ke AI. Paket twin mendapat "Data clear" dan rentang plafon: Invoice Rp456 juta sampai Rp680 juta, Koperasi Rp845 juta sampai Rp1,352 miliar (pengajuan Rp1,5 miliar).
 

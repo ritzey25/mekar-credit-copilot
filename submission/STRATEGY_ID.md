@@ -51,14 +51,14 @@ Rentang plafon konservatif. Kode menghitung setiap batas dua kali, dengan parame
 
 Satu skrip membuat paket dummy yang mengikuti format dokumen asli, menanam kesalahan sebagai saklar, dan menulis kunci jawabannya. Paket twin tanpa kesalahan mengukur alarm palsu.
 
-| Ukuran | AI live ({{LIVE: model and runs}}) | Aturan saja (offline) |
+| Ukuran | AI live (gemini-helium, 1 run per paket) | Aturan saja (offline) |
 |---|---|---|
-| Kesalahan tertanam yang tertangkap (Pack I 10, Pack K 8) | {{LIVE: recall}} | 18 dari 18 |
-| Alarm palsu di paket twin | {{LIVE: false flags}} | 0 |
-| Field yang terbaca benar | {{LIVE: extraction accuracy}} | 100% |
-| Waktu dan token per paket | {{LIVE: seconds}}, {{LIVE: tokens}} | tidak berlaku |
+| Kesalahan tertanam yang tertangkap (Pack I 10, Pack K 8) | 18 dari 18, 1 run | 18 dari 18 |
+| Alarm palsu di paket twin | 0 | 0 |
+| Field yang terbaca benar | 99,6% (98,4% sampai 100%) | 100% |
+| Waktu dan token per paket | 38 sampai 128 detik, 23.700 sampai 32.200 token | tidak berlaku |
 
-Biaya dan pilihan model: {{LIVE: cost per pack at USD 1,50 and 7,50 per million input and output tokens, and which model won on this scorecard}}.
+Biaya dan pilihan model: sekitar USD 0,10 sampai 0,16 per paket (token dikali USD 1,50 dan 7,50 per juta token input dan output). gemini-helium dipakai karena gemini-4-hydrogen tidak tersedia (503, permintaan tinggi) saat uji 21 Desember; kode otomatis pindah ke gemini-4-hydrogen bila gemini-helium gagal.
 
 ## 5. Ukuran keberhasilan dan rollout
 

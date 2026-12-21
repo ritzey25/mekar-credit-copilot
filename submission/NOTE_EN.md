@@ -18,12 +18,12 @@ The documents come in too many formats for fixed rules, so Gemini reads each pag
 
 The dummy packs follow the real document formats and contain errors that I planted; copies without errors (twins) measure false alarms.
 
-| Measure | Live AI ({{LIVE: model and runs}}) | Rules only (offline) |
+| Measure | Live AI (gemini-helium, 1 run per pack) | Rules only (offline) |
 |---|---|---|
-| Planted errors caught | {{LIVE: recall}} | 18 of 18 |
-| False alarms on the 2 twin packs | {{LIVE: false flags}} | 0 |
-| Fields read correctly | {{LIVE: extraction accuracy}} | 100% (truth file) |
-| Time and tokens per pack | {{LIVE: seconds}}, {{LIVE: tokens}} | not applicable |
+| Planted errors caught | 18 of 18, 1 run | 18 of 18 |
+| False alarms on the 2 twin packs | 0 | 0 |
+| Fields read correctly | 99.6% (98.4% to 100%) | 100% (truth file) |
+| Time and tokens per pack | 38 to 128 seconds, 23,700 to 32,200 tokens | not applicable |
 
 In Pack I, the copilot finds an invoice that Mekar already funded (shown next to the funding record) and a white-text instruction in the MOU that never reaches the AI. The twin packs get "Data clear" and a limit range: Invoice Rp456 million to Rp680 million, Koperasi Rp845 million to Rp1.352 billion, below the Rp1.5 billion request.
 

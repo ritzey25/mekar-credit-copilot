@@ -51,14 +51,14 @@ Conservative limit range. Code computes each cap twice, with strict and with sta
 
 One script builds dummy packs that follow the real document formats, plants errors as on/off switches, and writes the answer key. Twin packs without errors measure false alarms.
 
-| Measure | Live AI ({{LIVE: model and runs}}) | Rules only (offline) |
+| Measure | Live AI (gemini-helium, 1 run per pack) | Rules only (offline) |
 |---|---|---|
-| Planted errors caught (Pack I 10, Pack K 8) | {{LIVE: recall}} | 18 of 18 |
-| False alarms on the twins | {{LIVE: false flags}} | 0 |
-| Fields read correctly | {{LIVE: extraction accuracy}} | 100% |
-| Time and tokens per pack | {{LIVE: seconds}}, {{LIVE: tokens}} | not applicable |
+| Planted errors caught (Pack I 10, Pack K 8) | 18 of 18, 1 run | 18 of 18 |
+| False alarms on the twins | 0 | 0 |
+| Fields read correctly | 99.6% (98.4% to 100%) | 100% |
+| Time and tokens per pack | 38 to 128 seconds, 23,700 to 32,200 tokens | not applicable |
 
-Cost and model choice: {{LIVE: cost per pack at USD 1.50 and 7.50 per million input and output tokens, and which model won on this scorecard}}.
+Cost and model choice: about USD 0.10 to 0.16 per pack (tokens at USD 1.50 and 7.50 per million input and output tokens). gemini-helium was used because gemini-4-hydrogen was unavailable (503, high demand) during testing on 21 December; the code falls back to gemini-4-hydrogen when gemini-helium fails.
 
 ## 5. Measurement and rollout
 

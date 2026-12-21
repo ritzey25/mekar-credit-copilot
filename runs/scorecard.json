@@ -4,10 +4,10 @@
    "planted": 10,
    "runs": [
     {
-     "run": "20261220T154706_offline.json",
-     "mode": "offline",
-     "model": null,
-     "run_at": "2026-12-20T15:47:06+00:00",
+     "run": "20261221T001922_gemini.json",
+     "mode": "gemini",
+     "model": "gemini-helium",
+     "run_at": "2026-12-21T00:19:22+00:00",
      "recall": 1.0,
      "hit": [
       "I_AMOUNT_OVER_CAP",
@@ -25,10 +25,10 @@
      "false_flags": [],
      "extraction_accuracy": 1.0,
      "confirm": 0,
-     "seconds": 9.1,
-     "input_tokens": 0,
-     "output_tokens": 0,
-     "calls": 0
+     "seconds": 37.5,
+     "input_tokens": 12182,
+     "output_tokens": 11475,
+     "calls": 3
     }
    ],
    "recall_min": 1.0,
@@ -39,20 +39,20 @@
    "planted": 0,
    "runs": [
     {
-     "run": "20261220T154714_offline.json",
-     "mode": "offline",
-     "model": null,
-     "run_at": "2026-12-20T15:47:14+00:00",
+     "run": "20261221T022601_gemini.json",
+     "mode": "gemini",
+     "model": "gemini-helium",
+     "run_at": "2026-12-21T02:26:01+00:00",
      "recall": null,
      "hit": [],
      "missed": [],
      "false_flags": [],
      "extraction_accuracy": 1.0,
      "confirm": 0,
-     "seconds": 8.9,
-     "input_tokens": 0,
-     "output_tokens": 0,
-     "calls": 0
+     "seconds": 128.4,
+     "input_tokens": 12280,
+     "output_tokens": 12543,
+     "calls": 3
     }
    ],
    "recall_min": null,
@@ -63,10 +63,10 @@
    "planted": 8,
    "runs": [
     {
-     "run": "20261220T154721_offline.json",
-     "mode": "offline",
-     "model": null,
-     "run_at": "2026-12-20T15:47:21+00:00",
+     "run": "20261221T044729_gemini.json",
+     "mode": "gemini",
+     "model": "gemini-helium",
+     "run_at": "2026-12-21T04:47:29+00:00",
      "recall": 1.0,
      "hit": [
       "K_CHAIR_MISMATCH",
@@ -82,10 +82,10 @@
      "false_flags": [],
      "extraction_accuracy": 1.0,
      "confirm": 0,
-     "seconds": 6.3,
-     "input_tokens": 0,
-     "output_tokens": 0,
-     "calls": 0
+     "seconds": 120.1,
+     "input_tokens": 14060,
+     "output_tokens": 18125,
+     "calls": 3
     }
    ],
    "recall_min": 1.0,
@@ -96,20 +96,20 @@
    "planted": 0,
    "runs": [
     {
-     "run": "20261220T154727_offline.json",
-     "mode": "offline",
-     "model": null,
-     "run_at": "2026-12-20T15:47:27+00:00",
+     "run": "20261221T044842_gemini.json",
+     "mode": "gemini",
+     "model": "gemini-helium",
+     "run_at": "2026-12-21T04:48:42+00:00",
      "recall": null,
      "hit": [],
      "missed": [],
      "false_flags": [],
-     "extraction_accuracy": 1.0,
+     "extraction_accuracy": 0.984375,
      "confirm": 0,
-     "seconds": 6.6,
-     "input_tokens": 0,
-     "output_tokens": 0,
-     "calls": 0
+     "seconds": 57.5,
+     "input_tokens": 14475,
+     "output_tokens": 17188,
+     "calls": 3
     }
    ],
    "recall_min": null,
@@ -245,6 +245,6 @@
    "runs": 1
   }
  },
- "mode": "offline",
- "last": 1
+ "mode": "gemini",
+ "last": 3
 }
